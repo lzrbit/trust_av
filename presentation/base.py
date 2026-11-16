@@ -27,6 +27,7 @@ def saved_relative(name):
     if name.startswith('whatif_'):return Path('outputs/whatif/tables')/name
     if name.startswith(('controlled_parameter_','within_person_trust_')):return Path('outputs/parameters/tables')/name
     if name=='prepost_harmonized.csv':return Path('outputs/prepost/tables')/name
+    if name.startswith('country_shape_random_group'):return Path('outputs/country_reference/tables')/name
     if name.startswith('hb_braking_box'):return Path('outputs/boxes/tables')/name
     if name=='hb_braking_paired_tests.csv':return Path('outputs/hb_tests/tables')/name
     return Path('outputs/presentation/tables')/name

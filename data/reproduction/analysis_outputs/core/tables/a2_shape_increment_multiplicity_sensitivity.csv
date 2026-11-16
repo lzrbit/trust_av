@@ -1,0 +1,7 @@
+protocol,item,delta_r2,ci_low_bonferroni_6,ci_high_bonferroni_6,bootstrap_draws,family,scope
+participant_5fold,overall,0.004444342554646699,-0.00415472829749234,0.012665302871749188,6000,six outcome/protocol shape-above-mean contrasts,exploratory fixed-OOF participant bootstrap; Bonferroni percentile sensitivity
+participant_5fold,acc,0.0011667398992334674,-0.003802096077798854,0.00583843223114382,6000,six outcome/protocol shape-above-mean contrasts,exploratory fixed-OOF participant bootstrap; Bonferroni percentile sensitivity
+participant_5fold,lks,0.005913348815348629,6.843176594977338e-05,0.012446768322395796,6000,six outcome/protocol shape-above-mean contrasts,exploratory fixed-OOF participant bootstrap; Bonferroni percentile sensitivity
+leave_country_out,overall,0.0046903264919056385,-0.003866877921630874,0.013013502612142064,6000,six outcome/protocol shape-above-mean contrasts,exploratory fixed-OOF participant bootstrap; Bonferroni percentile sensitivity
+leave_country_out,acc,0.0018727589730592874,-0.0030499582023166207,0.006652651818106989,6000,six outcome/protocol shape-above-mean contrasts,exploratory fixed-OOF participant bootstrap; Bonferroni percentile sensitivity
+leave_country_out,lks,0.005980496889948249,-0.00014807429256691144,0.012738318271389753,6000,six outcome/protocol shape-above-mean contrasts,exploratory fixed-OOF participant bootstrap; Bonferroni percentile sensitivity

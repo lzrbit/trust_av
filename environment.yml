@@ -1,0 +1,10 @@
+# Environment verified with reproduce.py (macOS, Python 3.11; 16 November 2026).
+# conda env create -f environment.yml && conda activate trust_av
+name: trust_av
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt

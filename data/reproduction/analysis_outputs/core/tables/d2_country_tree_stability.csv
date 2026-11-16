@@ -1,0 +1,29 @@
+node_id,member_countries,n_countries,minimum_country_n,any_small_n_country,bootstrap_clade_recovery,conditional_recovery_including_degenerate_singletons,uncertainty_estimable_for_all_members,bootstrap_replicates,bootstrap_incomplete_profile_rejections
+53,Gambia | India,2,1,True,,0.9,False,500,3
+47,Iceland | Qatar,2,2,True,0.276,0.276,True,500,3
+33,Germany | Netherlands,2,80,False,0.366,0.366,True,500,3
+37,France | Germany | Netherlands,3,50,False,0.136,0.136,True,500,3
+29,Greece | Spain,2,129,False,0.196,0.196,True,500,3
+32,Greece | Italy | Spain,3,129,False,0.258,0.258,True,500,3
+34,Greece | Italy | Portugal | Spain,4,129,False,0.342,0.342,True,500,3
+36,Greece | Italy | Portugal | Spain | Sweden,5,24,True,0.122,0.122,True,500,3
+42,France | Germany | Greece | Italy | Netherlands | Portugal | Spain | Sweden,8,24,True,0.08,0.08,True,500,3
+43,France | Germany | Greece | Italy | Netherlands | Norway | Portugal | Spain | Sweden,9,6,True,0.008,0.008,True,500,3
+45,Belgium | France | Germany | Greece | Italy | Netherlands | Norway | Portugal | Spain | Sweden,10,6,True,0.016,0.016,True,500,3
+49,Belgium | France | Germany | Greece | Iceland | Italy | Netherlands | Norway | Portugal | Qatar | Spain | Sweden,12,2,True,0.006,0.006,True,500,3
+41,Denmark | Estonia,2,4,True,0.214,0.214,True,500,3
+46,Denmark | Estonia | South Korea,3,4,True,0.024,0.024,True,500,3
+38,Latvia | Slovenia,2,15,True,0.066,0.066,True,500,3
+30,Hungary | Poland,2,65,False,0.66,0.66,True,500,3
+31,Czech Republic | Hungary | Poland,3,28,True,0.6,0.6,True,500,3
+35,Austria | Finland,2,11,True,0.096,0.096,True,500,3
+39,Austria | Czech Republic | Finland | Hungary | Poland,5,11,True,0.034,0.034,True,500,3
+40,Austria | Czech Republic | Finland | Hungary | Latvia | Poland | Slovenia,7,11,True,0.008,0.008,True,500,3
+44,Austria | Czech Republic | Finland | Hungary | Latvia | Poland | Slovenia | Switzerland,8,11,True,0.002,0.002,True,500,3
+48,Austria | Czech Republic | Denmark | Estonia | Finland | Hungary | Latvia | Poland | Slovenia | South Korea | Switzerland,11,4,True,0.006,0.006,True,500,3
+50,Austria | Czech Republic | Denmark | Estonia | Finland | Hungary | Latvia | Poland | Slovenia | South Korea | Switzerland | Ukraine,12,1,True,,0.006,False,500,3
+52,Austria | Belgium | Czech Republic | Denmark | Estonia | Finland | France | Germany | Greece | Hungary | Iceland | Italy | Latvia | Netherlands | Norway | Poland | Portugal | Qatar | Slovenia | South Korea | Spain | Sweden | Switzerland | Ukraine,24,1,True,,0.166,False,500,3
+54,Austria | Belgium | Czech Republic | Denmark | Estonia | Finland | France | Germany | Greece | Grenada | Hungary | Iceland | Italy | Latvia | Netherlands | Norway | Poland | Portugal | Qatar | Slovenia | South Korea | Spain | Sweden | Switzerland | Ukraine,25,1,True,,0.236,False,500,3
+51,United Kingdom of Great Britain and Northern Ireland | United States of America,2,1,True,,0.992,False,500,3
+55,Austria | Belgium | Czech Republic | Denmark | Estonia | Finland | France | Germany | Greece | Grenada | Hungary | Iceland | Italy | Latvia | Netherlands | Norway | Poland | Portugal | Qatar | Slovenia | South Korea | Spain | Sweden | Switzerland | Ukraine | United Kingdom of Great Britain and Northern Ireland | United States of America,27,1,True,,0.89,False,500,3
+56,Austria | Belgium | Czech Republic | Denmark | Estonia | Finland | France | Gambia | Germany | Greece | Grenada | Hungary | Iceland | India | Italy | Latvia | Netherlands | Norway | Poland | Portugal | Qatar | Slovenia | South Korea | Spain | Sweden | Switzerland | Ukraine | United Kingdom of Great Britain and Northern Ireland | United States of America,29,1,True,,1.0,False,500,3

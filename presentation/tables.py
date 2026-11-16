@@ -34,6 +34,17 @@ def build(workspace):
         r['file']='outputs/presentation/tables/'+r['file']
         r['sources']=[{'path':'outputs/parameter_inference/tables/'+name,'sha256':value} for name,value in extra['input_hashes'].items()]
         manifest['tables'].append(r)
+    from . import tables_v10
+    ref=root/'outputs/country_reference/tables/country_shape_random_group_reference.csv'
+    if not ref.exists():raise SystemExit('Table S23 needs the country-reference stage output: '+str(ref.relative_to(root)))
+    content,n=tables_v10.table23(ref);target=tables/'table_s23_country_shape_reference.tex';target.write_text(content)
+    manifest['tables'].append({'number':23,'file':str(target.relative_to(root)),'sha256':tables_extra.sha(target),
+        'sources':[{'path':str(ref.relative_to(root)),'sha256':tables_extra.sha(ref)}],'n_display_rows':n,
+        'conversion':'Saved values formatted; no new estimation'})
+    edited=tables_v10.apply_text_edits(tables)
+    for r in manifest['tables']:
+        f=root/r['file']
+        if f.name in edited:r.update(sha256=tables_extra.sha(f),conversion=r.get('conversion','')+'; v10 wording (presentation/tables_v10.py)')
     manifest.update(status='pass',output_count=len(manifest['tables']),producer_hashes={p.name:tables_extra.sha(p) for p in sorted(Path(__file__).parent.glob('*tables*.py'))})
     manifest_path.write_text(json.dumps(manifest,indent=2)+'\n')
     return manifest

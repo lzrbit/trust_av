@@ -1,0 +1,204 @@
+country,family,n_participants,n_events,mean_signed_contribution,mean_absolute_contribution,interpretation
+Austria,Automation experience,16,256,0.006704351939509698,0.06510316794056417,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Austria,Demographics and experience,16,256,-0.015454400060066284,0.13505202592452278,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Austria,Driving history and habits,16,256,0.0013310834356450255,0.06587020750812579,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Austria,Initial acceptance items,16,256,-0.04430582488965909,0.06607945851996658,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Austria,Initial trust,16,256,-0.050401667226782326,0.09947168355798791,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Austria,Questionnaire identity,16,256,0.027394355150654484,0.6024751436576747,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Austria,Reported country,16,256,0.03159245794880205,0.03340536674310869,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Belgium,Automation experience,23,368,0.01152654646679548,0.06736245021488747,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Belgium,Demographics and experience,23,368,0.07904176790778199,0.12426572664800023,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Belgium,Driving history and habits,23,368,0.030591175560976163,0.0675311748068621,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Belgium,Initial acceptance items,23,368,0.006390579960496994,0.046468227026250905,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Belgium,Initial trust,23,368,-0.005943868148972152,0.10985807564202352,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Belgium,Questionnaire identity,23,368,-0.01089338602594094,0.61424895842747,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Belgium,Reported country,23,368,0.08172718699737139,0.08172718699737139,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Czech Republic,Automation experience,28,448,0.004305045455589316,0.07242253467160162,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Czech Republic,Demographics and experience,28,448,-0.016460365904972872,0.09327060071841035,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Czech Republic,Driving history and habits,28,448,-0.007535292930011427,0.07386580955579514,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Czech Republic,Initial acceptance items,28,448,-0.005498372357359998,0.05787561056439645,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Czech Republic,Initial trust,28,448,-0.008959164192046646,0.0870549768861526,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Czech Republic,Questionnaire identity,28,448,-0.020282022301443197,0.5801838608215645,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Czech Republic,Reported country,28,448,-0.041907906667739754,0.057579860350063,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Denmark,Automation experience,4,63,0.021453594988769698,0.039184722655157406,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Denmark,Demographics and experience,4,63,0.07278694300488985,0.14156654992415257,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Denmark,Driving history and habits,4,63,-0.02509844605484279,0.07002799073146002,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Denmark,Initial acceptance items,4,63,0.023095677183286024,0.03605620849927107,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Denmark,Initial trust,4,63,0.04940987875903569,0.08825664345516929,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Denmark,Questionnaire identity,4,63,0.06443706862838128,0.586257180273529,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Denmark,Reported country,4,63,0.02335017757308292,0.02335017757308292,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Estonia,Automation experience,19,304,0.041884831322230656,0.10653113641021641,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Estonia,Demographics and experience,19,304,-0.007976926113926393,0.08916622165005313,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Estonia,Driving history and habits,19,304,-0.011407981316790437,0.05070125497505202,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Estonia,Initial acceptance items,19,304,-0.02268359255665593,0.04380069139423848,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Estonia,Initial trust,19,304,0.006899499433920435,0.06326280890749189,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Estonia,Questionnaire identity,19,304,-0.007472662816669339,0.5918254181198795,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Estonia,Reported country,19,304,-0.3964245558992266,0.3964245558992266,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Finland,Automation experience,11,176,-0.01948702246861092,0.029364816977849338,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Finland,Demographics and experience,11,176,0.09578340143695142,0.11854453871591639,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Finland,Driving history and habits,11,176,-0.022175224468112518,0.08516528298856983,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Finland,Initial acceptance items,11,176,0.007568426924224845,0.028834637530229437,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Finland,Initial trust,11,176,0.016729630843803234,0.10176566066688912,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Finland,Questionnaire identity,11,176,-0.022629068618189193,0.6314886679455863,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Finland,Reported country,11,176,0.187267779654899,0.187267779654899,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+France,Automation experience,50,796,0.005942268798617964,0.0818634728953866,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+France,Demographics and experience,50,796,0.015577682618753749,0.1284202004658847,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+France,Driving history and habits,50,796,0.041170558691455084,0.11481528574653241,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+France,Initial acceptance items,50,796,0.003477162524445733,0.03981958560654476,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+France,Initial trust,50,796,0.0040669377220828975,0.07010693045205983,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+France,Questionnaire identity,50,796,0.004037717372013042,0.6068958506255739,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+France,Reported country,50,796,0.4339478437464492,0.4339478437464492,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Gambia,Automation experience,1,16,-0.07169977262662175,0.07169977262662175,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Gambia,Demographics and experience,1,16,-0.08346667005577182,0.08346667005577182,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Gambia,Driving history and habits,1,16,-0.03818281163926315,0.03818281163926315,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Gambia,Initial acceptance items,1,16,-0.008355889838172398,0.012726548444761659,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Gambia,Initial trust,1,16,0.07720526952971885,0.07720526952971885,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Gambia,Questionnaire identity,1,16,-0.20809906104657566,0.5841734821348514,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Gambia,Reported country,1,16,0.026923598535158508,0.026923598535158508,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Germany,Automation experience,114,1824,0.03241550751981184,0.09856396503129647,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Germany,Demographics and experience,114,1824,0.018707999168260558,0.10960502716673139,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Germany,Driving history and habits,114,1824,-0.00527447152704649,0.07461844206708601,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Germany,Initial acceptance items,114,1824,-0.004266168242588039,0.05359955348044825,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Germany,Initial trust,114,1824,0.0019045706512728332,0.09624650309705739,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Germany,Questionnaire identity,114,1824,-0.008261306454911205,0.6094929078364606,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Germany,Reported country,114,1824,0.11325438854332481,0.11376821226208493,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Greece,Automation experience,129,2061,0.011427466978361759,0.07689213877470881,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Greece,Demographics and experience,129,2061,0.036116176368755144,0.11740509313656032,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Greece,Driving history and habits,129,2061,0.009060270504349124,0.06851446282923324,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Greece,Initial acceptance items,129,2061,0.0036409443810961825,0.04893242204919749,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Greece,Initial trust,129,2061,0.010454555469071234,0.08282345537216916,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Greece,Questionnaire identity,129,2061,-0.01600070150778147,0.5993759875696675,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Greece,Reported country,129,2061,0.020822888260967214,0.02979783635615261,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Grenada,Automation experience,1,16,0.044500611806418,0.044500611806418,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Grenada,Demographics and experience,1,16,0.30747575341114675,0.30747575341114675,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Grenada,Driving history and habits,1,16,-0.10712954309326983,0.10712954309326983,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Grenada,Initial acceptance items,1,16,0.08175794511520042,0.08175794511520042,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Grenada,Initial trust,1,16,0.3383281218494758,0.3383281218494758,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Grenada,Questionnaire identity,1,16,0.08625965955738522,0.5808533160807383,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Grenada,Reported country,1,16,-0.0062811585453084445,0.011365999444235298,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Hungary,Automation experience,65,1038,0.004352689601920635,0.06849160699153233,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Hungary,Demographics and experience,65,1038,-0.029494547604269103,0.09831331340521224,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Hungary,Driving history and habits,65,1038,-0.0038590202491361105,0.07005095458032884,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Hungary,Initial acceptance items,65,1038,-0.013844489592618296,0.05618557047956413,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Hungary,Initial trust,65,1038,-0.021583511229927747,0.0746976114268386,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Hungary,Questionnaire identity,65,1038,-0.01485871273933616,0.5725212428929574,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Hungary,Reported country,65,1038,-0.10278557935501027,0.1031652010142707,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Iceland,Automation experience,2,32,-0.02754835422482116,0.02754835422482116,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Iceland,Demographics and experience,2,32,-0.04274911797568112,0.0569226779820049,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Iceland,Driving history and habits,2,32,0.0362876070610264,0.05082169353825268,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Iceland,Initial acceptance items,2,32,-0.03186862689152896,0.03430929881007214,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Iceland,Initial trust,2,32,0.0006337923586287183,0.06298142056960666,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Iceland,Questionnaire identity,2,32,-0.16125806416726327,0.6842151133312055,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Iceland,Reported country,2,32,0.027567168904762452,0.027567168904762452,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+India,Automation experience,1,16,-0.02516187998752989,0.025261436312791825,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+India,Demographics and experience,1,16,0.010704186458934332,0.02674847795403265,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+India,Driving history and habits,1,16,0.061796525094059244,0.061796525094059244,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+India,Initial acceptance items,1,16,0.002953649821540019,0.012275367635297685,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+India,Initial trust,1,16,-0.07255357557799706,0.07255357557799706,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+India,Questionnaire identity,1,16,0.127065913626031,0.6814748321659061,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+India,Reported country,1,16,0.03192403508083512,0.03192403508083512,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Italy,Automation experience,353,5635,-0.004561532584328971,0.06987202650429919,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Italy,Demographics and experience,353,5635,0.006072942847144757,0.11519051296056418,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Italy,Driving history and habits,353,5635,-0.013457627820148137,0.07301108159386266,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Italy,Initial acceptance items,353,5635,-0.004891182681846231,0.043635884190407224,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Italy,Initial trust,353,5635,-0.00892963406271802,0.08267534491299491,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Italy,Questionnaire identity,353,5635,-0.0029603417251123296,0.593382815615193,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Italy,Reported country,353,5635,0.03264866040192613,0.03644148110854299,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Latvia,Automation experience,15,240,0.041611011988406214,0.09488896894163264,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Latvia,Demographics and experience,15,240,-0.06979654558564012,0.13115732167546273,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Latvia,Driving history and habits,15,240,0.004792388497532154,0.08704961971513188,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Latvia,Initial acceptance items,15,240,-0.0025363281444974275,0.05821820557726609,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Latvia,Initial trust,15,240,0.054651465597323146,0.07961728465591396,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Latvia,Questionnaire identity,15,240,0.021244598852435296,0.5974683259464796,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Latvia,Reported country,15,240,0.0345737084195038,0.03913176748683062,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Netherlands,Automation experience,80,1280,0.026628326534841464,0.0793874326051178,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Netherlands,Demographics and experience,80,1280,0.0002711924479151119,0.10902289145930508,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Netherlands,Driving history and habits,80,1280,-0.012151504673395123,0.07278196112213556,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Netherlands,Initial acceptance items,80,1280,-0.005989049952058891,0.03666077916876452,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Netherlands,Initial trust,80,1280,-0.00876748504165381,0.083826343710414,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Netherlands,Questionnaire identity,80,1280,0.02397164469223024,0.5947776475586174,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Netherlands,Reported country,80,1280,0.0657487664898315,0.06631762315218138,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Norway,Automation experience,6,94,0.0047871129109823265,0.051718427033539044,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Norway,Demographics and experience,6,94,0.14902459231498566,0.150666817917537,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Norway,Driving history and habits,6,94,-0.006372266675003111,0.07555817637400146,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Norway,Initial acceptance items,6,94,0.006609974895069657,0.03037182127263932,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Norway,Initial trust,6,94,-0.016541738432653892,0.059566699688465986,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Norway,Questionnaire identity,6,94,0.003105187768490395,0.6543087580221869,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Norway,Reported country,6,94,0.0360327445176844,0.0360327445176844,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Poland,Automation experience,439,7019,-0.002427509452603244,0.08186737425692224,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Poland,Demographics and experience,439,7019,-0.03822974456562017,0.11986717706721672,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Poland,Driving history and habits,439,7019,-0.010147070894123705,0.07670300167210502,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Poland,Initial acceptance items,439,7019,0.0036079507499201966,0.05430588320061178,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Poland,Initial trust,439,7019,0.009747578531900199,0.09272758077700118,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Poland,Questionnaire identity,439,7019,-0.005254141051503181,0.5241002346408261,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Poland,Reported country,439,7019,-0.2198116508293512,0.2199851763299579,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Portugal,Automation experience,583,9305,-0.0076258248607242,0.07218911236266248,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Portugal,Demographics and experience,583,9305,-0.016576426770717773,0.11065315426096035,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Portugal,Driving history and habits,583,9305,0.006133398361842678,0.0674532207493701,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Portugal,Initial acceptance items,583,9305,0.0016125160509841035,0.045290770196493836,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Portugal,Initial trust,583,9305,-0.00479733858061402,0.0756532440971357,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Portugal,Questionnaire identity,583,9305,0.007393575487483741,0.5988937133204484,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Portugal,Reported country,583,9305,0.07423511476904919,0.0743371324289239,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Qatar,Automation experience,2,32,-0.05601464640191479,0.05601464640191479,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Qatar,Demographics and experience,2,32,0.09591870660860735,0.1832337444145861,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Qatar,Driving history and habits,2,32,-0.03058052397671388,0.06346972847578441,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Qatar,Initial acceptance items,2,32,0.032664174125840786,0.0411897388122427,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Qatar,Initial trust,2,32,0.15808076697120102,0.20770238498533516,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Qatar,Questionnaire identity,2,32,0.15466178983460005,0.5285141949488539,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Qatar,Reported country,2,32,0.02717913181029951,0.02717913181029951,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Slovenia,Automation experience,25,400,0.009865017480653014,0.06830696922079732,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Slovenia,Demographics and experience,25,400,-0.05005893834854589,0.09611558094637751,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Slovenia,Driving history and habits,25,400,0.018199910944494663,0.07858201211512232,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Slovenia,Initial acceptance items,25,400,0.010260223587946038,0.04470491921454867,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Slovenia,Initial trust,25,400,0.0158367748231515,0.0718920707212372,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Slovenia,Questionnaire identity,25,400,0.015467130242877278,0.5871665003001307,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Slovenia,Reported country,25,400,0.066954962029523,0.06882890174909159,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+South Korea,Automation experience,4,64,-0.01814098460572202,0.033491185139197285,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+South Korea,Demographics and experience,4,64,0.12406488099935149,0.14701399035150117,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+South Korea,Driving history and habits,4,64,0.032726201354648446,0.08018127420453904,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+South Korea,Initial acceptance items,4,64,0.002430332816785172,0.033745694849626875,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+South Korea,Initial trust,4,64,0.06746771695399403,0.10818900835096831,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+South Korea,Questionnaire identity,4,64,0.04115733032713359,0.6278703690396914,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+South Korea,Reported country,4,64,0.016397026865946566,0.021115650620963225,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Spain,Automation experience,154,2460,0.012014871617946636,0.08395314379660826,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Spain,Demographics and experience,154,2460,0.05466617096159453,0.12532430251400994,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Spain,Driving history and habits,154,2460,0.003422896567391645,0.07286062960111372,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Spain,Initial acceptance items,154,2460,-4.508775450350685e-05,0.04452047674225285,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Spain,Initial trust,154,2460,-0.016890000507346885,0.08171222035328361,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Spain,Questionnaire identity,154,2460,0.011068940204383714,0.6053058077985595,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Spain,Reported country,154,2460,0.05298442171362551,0.05411942860543413,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Sweden,Automation experience,24,384,0.03228882252036766,0.07225022641581223,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Sweden,Demographics and experience,24,384,0.02860869167490079,0.10424499976110736,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Sweden,Driving history and habits,24,384,-0.0037101795703739873,0.07337828891613514,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Sweden,Initial acceptance items,24,384,-0.01616296738176197,0.03583157517580334,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Sweden,Initial trust,24,384,0.0073004645644048766,0.10104963113427494,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Sweden,Questionnaire identity,24,384,-0.037188907556079794,0.6016942578491122,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Sweden,Reported country,24,384,0.052711894985526524,0.0571246320841885,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Switzerland,Automation experience,12,191,0.004423836222952213,0.05101609822245596,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Switzerland,Demographics and experience,12,191,0.1101430647704726,0.17945250779555508,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Switzerland,Driving history and habits,12,191,0.035152977207848025,0.06958055759740987,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Switzerland,Initial acceptance items,12,191,0.0045457716519048215,0.033111538824000156,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Switzerland,Initial trust,12,191,0.029054447923867056,0.10219009332129725,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Switzerland,Questionnaire identity,12,191,0.005053897757358372,0.6552075212766494,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Switzerland,Reported country,12,191,0.04082176974546858,0.04146178719453146,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Ukraine,Automation experience,1,16,-0.06201139823740706,0.06201139823740706,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Ukraine,Demographics and experience,1,16,-0.022959236746522827,0.022959236746522827,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Ukraine,Driving history and habits,1,16,-0.12159099081327909,0.12159099081327909,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Ukraine,Initial acceptance items,1,16,0.026871780756542382,0.026871780756542382,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Ukraine,Initial trust,1,16,-0.007973705725145571,0.012187061461542931,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Ukraine,Questionnaire identity,1,16,-0.01449389761734765,0.6658121033518225,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+Ukraine,Reported country,1,16,0.04431931201584156,0.04431931201584156,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United Kingdom of Great Britain and Northern Ireland,Automation experience,1,16,-0.021563424696363253,0.03168179928731743,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United Kingdom of Great Britain and Northern Ireland,Demographics and experience,1,16,0.00046921397889837307,0.023014259846229457,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United Kingdom of Great Britain and Northern Ireland,Driving history and habits,1,16,-0.22038269639913016,0.22038269639913016,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United Kingdom of Great Britain and Northern Ireland,Initial acceptance items,1,16,0.06760887585321569,0.06760887585321569,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United Kingdom of Great Britain and Northern Ireland,Initial trust,1,16,0.31213191455908573,0.31213191455908573,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United Kingdom of Great Britain and Northern Ireland,Questionnaire identity,1,16,0.026483296612847956,0.632986251725852,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United Kingdom of Great Britain and Northern Ireland,Reported country,1,16,0.03192459631253579,0.03192459631253579,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United States of America,Automation experience,1,16,-0.01438661263531493,0.015229575740449497,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United States of America,Demographics and experience,1,16,0.2813674826373324,0.2813674826373324,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United States of America,Driving history and habits,1,16,0.06212816602001187,0.06212816602001187,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United States of America,Initial acceptance items,1,16,-0.05348423636920194,0.05348423636920194,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United States of America,Initial trust,1,16,0.20402157477440697,0.20402157477440697,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United States of America,Questionnaire identity,1,16,-0.060127605093319325,0.6713021419664545,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision
+United States of America,Reported country,1,16,0.02671749962836068,0.02671749962836068,Participant-held-out models; known-country setting; small-country descriptives do not establish population precision

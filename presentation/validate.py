@@ -3,6 +3,12 @@ import ast,hashlib,re,json
 from pathlib import Path
 REPO=Path(__file__).resolve().parents[1]
 
+def v10_figures():
+    """Version-10 figure registry from render_v10.ENTRIES ({'Fig1': 'figure_1_design', ...}); empty if absent."""
+    path=REPO/'render_v10.py'
+    if not path.exists():return {}
+    return {m.group(1):m.group(2) for m in re.finditer(r"'(Fig\w+)': \('([^']+)'",path.read_text())}
+
 def check(config,workspace,data,check_inputs=False,check_outputs=False,manuscript_dir=None):
     rows=config['figures_and_tables'];errors=[];warnings=[]
     ids=[r['id'] for r in rows];outs=[r['output'] for r in rows]
@@ -63,7 +69,9 @@ def check(config,workspace,data,check_inputs=False,check_outputs=False,manuscrip
         table_refs=set(re.findall(r'\\input\{tables/([^}]+)\}',supp));table_refs={p if p.endswith('.tex') else p+'.tex' for p in table_refs}
         for kind,actual in [('main_figure',refs(main)),('supplement_figure',refs(supp)),('supplement_table',table_refs)]:
             declared={Path(r['output']).name for r in rows if r['kind']==kind or (kind=='supplement_figure' and r['kind']=='supplement_figure_external')}
+            v10=v10_figures()
+            if v10 and kind!='supplement_table':declared={stem+'.pdf' for fid,stem in v10.items() if fid.startswith('FigS')==(kind=='supplement_figure')}
             if declared!=actual:errors.append(f'{kind} coverage differs: missing={sorted(actual-declared)} extra={sorted(declared-actual)}')
-    external=[r['id'] for r in rows if r['kind']=='supplement_figure_external']
+    external=[r['id'] for r in rows if r['kind']=='supplement_figure_external' and r['id'] not in v10_figures()]
     if external:warnings.append('Author-supplied artwork not rendered by this repository: '+', '.join(external))
     return {'status':'pass' if not errors else 'fail','scope':'Declared renderer/output/panel coverage'+('; numeric-input presence' if check_inputs else '')+('; output presence' if check_outputs else ''),'counts':{k:sum(r['kind']==k for r in rows) for k in ['main_figure','supplement_figure','supplement_table']},'unique_input_files':len(dependencies),'errors':errors,'warnings':warnings,'model_refit':False}

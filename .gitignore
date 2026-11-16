@@ -20,3 +20,8 @@ inputs/
 *.pdf
 *.png
 *.svg
+# Released, pseudonymised reproduction data (see data/reproduction/DATA.md)
+!data/reproduction/**/*.parquet
+# Stimulus frame embedded in Supplementary Fig. S2a
+!presentation/assets/driver_view_screenshot.png
+

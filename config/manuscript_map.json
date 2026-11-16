@@ -3338,6 +3338,25 @@
      "producer": "scenario-family"
     }
    ]
+  },
+  {
+   "id": "TableS23",
+   "kind": "supplement_table",
+   "output": "outputs/presentation/tables/table_s23_country_shape_reference.tex",
+   "producer": "presentation.tables.build",
+   "command": [
+    "python",
+    "manuscript.py",
+    "tables"
+   ],
+   "inputs": [
+    {
+     "base": "workspace",
+     "path": "outputs/country_reference/tables/country_shape_random_group_reference.csv",
+     "access": "derived_summary",
+     "producer": "country-reference"
+    }
+   ]
   }
  ],
  "analysis_entrypoint": "run.py",

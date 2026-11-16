@@ -1,0 +1,544 @@
+analysis,context,min_count,country,n_total,n_boundary_valid,n_radius_valid,n_local_count_valid,n_eligible,n_boundary_excluded,n_radius_excluded_after_boundary,n_count_excluded_after_boundary_radius
+primary,trust_pre_overall,5,ALL,2164,2116.0,2051.0,1639.0,1562,48.0,104.0,450.0
+primary,trust_pre_overall,5,Austria,16,15.0,14.0,12.0,11,1.0,1.0,3.0
+primary,trust_pre_overall,5,Belgium,23,22.0,19.0,15.0,13,1.0,3.0,6.0
+primary,trust_pre_overall,5,Czech Republic,28,27.0,26.0,23.0,22,1.0,1.0,4.0
+primary,trust_pre_overall,5,Denmark,4,4.0,3.0,3.0,3,0.0,1.0,0.0
+primary,trust_pre_overall,5,Estonia,19,19.0,15.0,16.0,13,0.0,4.0,2.0
+primary,trust_pre_overall,5,Finland,11,10.0,11.0,7.0,7,1.0,0.0,3.0
+primary,trust_pre_overall,5,France,50,48.0,47.0,36.0,34,2.0,3.0,11.0
+primary,trust_pre_overall,5,Gambia,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_overall,5,Germany,114,113.0,101.0,90.0,82,1.0,12.0,19.0
+primary,trust_pre_overall,5,Greece,129,128.0,126.0,100.0,99,1.0,3.0,26.0
+primary,trust_pre_overall,5,Grenada,1,1.0,0.0,1.0,0,0.0,1.0,0.0
+primary,trust_pre_overall,5,Hungary,65,64.0,60.0,52.0,47,1.0,5.0,12.0
+primary,trust_pre_overall,5,Iceland,2,2.0,2.0,1.0,1,0.0,0.0,1.0
+primary,trust_pre_overall,5,India,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_overall,5,Italy,353,341.0,337.0,259.0,249,12.0,15.0,77.0
+primary,trust_pre_overall,5,Latvia,15,14.0,14.0,12.0,11,1.0,1.0,2.0
+primary,trust_pre_overall,5,Netherlands,80,78.0,71.0,58.0,50,2.0,9.0,19.0
+primary,trust_pre_overall,5,Norway,6,6.0,6.0,6.0,6,0.0,0.0,0.0
+primary,trust_pre_overall,5,Poland,439,437.0,422.0,342.0,327,2.0,17.0,93.0
+primary,trust_pre_overall,5,Portugal,583,568.0,570.0,439.0,430,15.0,11.0,127.0
+primary,trust_pre_overall,5,Qatar,2,2.0,2.0,2.0,2,0.0,0.0,0.0
+primary,trust_pre_overall,5,Slovenia,25,25.0,25.0,16.0,16,0.0,0.0,9.0
+primary,trust_pre_overall,5,South Korea,4,4.0,3.0,4.0,3,0.0,1.0,0.0
+primary,trust_pre_overall,5,Spain,154,148.0,141.0,115.0,108,6.0,11.0,29.0
+primary,trust_pre_overall,5,Sweden,24,23.0,21.0,18.0,17,1.0,3.0,3.0
+primary,trust_pre_overall,5,Switzerland,12,12.0,11.0,8.0,7,0.0,1.0,4.0
+primary,trust_pre_overall,5,Ukraine,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_overall,5,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_overall,5,United States of America,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_overall,10,ALL,2164,2116.0,2051.0,873.0,830,48.0,104.0,1182.0
+primary,trust_pre_overall,10,Austria,16,15.0,14.0,8.0,7,1.0,1.0,7.0
+primary,trust_pre_overall,10,Belgium,23,22.0,19.0,10.0,10,1.0,3.0,9.0
+primary,trust_pre_overall,10,Czech Republic,28,27.0,26.0,14.0,14,1.0,1.0,12.0
+primary,trust_pre_overall,10,Denmark,4,4.0,3.0,2.0,2,0.0,1.0,1.0
+primary,trust_pre_overall,10,Estonia,19,19.0,15.0,7.0,5,0.0,4.0,10.0
+primary,trust_pre_overall,10,Finland,11,10.0,11.0,3.0,3,1.0,0.0,7.0
+primary,trust_pre_overall,10,France,50,48.0,47.0,16.0,14,2.0,3.0,31.0
+primary,trust_pre_overall,10,Gambia,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_overall,10,Germany,114,113.0,101.0,53.0,48,1.0,12.0,53.0
+primary,trust_pre_overall,10,Greece,129,128.0,126.0,55.0,55,1.0,3.0,70.0
+primary,trust_pre_overall,10,Grenada,1,1.0,0.0,1.0,0,0.0,1.0,0.0
+primary,trust_pre_overall,10,Hungary,65,64.0,60.0,28.0,25,1.0,5.0,34.0
+primary,trust_pre_overall,10,Iceland,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,trust_pre_overall,10,India,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_overall,10,Italy,353,341.0,337.0,143.0,138,12.0,15.0,188.0
+primary,trust_pre_overall,10,Latvia,15,14.0,14.0,6.0,5,1.0,1.0,8.0
+primary,trust_pre_overall,10,Netherlands,80,78.0,71.0,31.0,27,2.0,9.0,42.0
+primary,trust_pre_overall,10,Norway,6,6.0,6.0,3.0,3,0.0,0.0,3.0
+primary,trust_pre_overall,10,Poland,439,437.0,422.0,167.0,161,2.0,17.0,259.0
+primary,trust_pre_overall,10,Portugal,583,568.0,570.0,234.0,229,15.0,11.0,328.0
+primary,trust_pre_overall,10,Qatar,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,trust_pre_overall,10,Slovenia,25,25.0,25.0,10.0,10,0.0,0.0,15.0
+primary,trust_pre_overall,10,South Korea,4,4.0,3.0,2.0,2,0.0,1.0,1.0
+primary,trust_pre_overall,10,Spain,154,148.0,141.0,68.0,62,6.0,11.0,75.0
+primary,trust_pre_overall,10,Sweden,24,23.0,21.0,6.0,5,1.0,3.0,15.0
+primary,trust_pre_overall,10,Switzerland,12,12.0,11.0,5.0,4,0.0,1.0,7.0
+primary,trust_pre_overall,10,Ukraine,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_overall,10,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_overall,10,United States of America,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_overall,20,ALL,2164,2116.0,2051.0,12.0,12,48.0,104.0,2000.0
+primary,trust_pre_overall,20,Austria,16,15.0,14.0,0.0,0,1.0,1.0,14.0
+primary,trust_pre_overall,20,Belgium,23,22.0,19.0,0.0,0,1.0,3.0,19.0
+primary,trust_pre_overall,20,Czech Republic,28,27.0,26.0,0.0,0,1.0,1.0,26.0
+primary,trust_pre_overall,20,Denmark,4,4.0,3.0,0.0,0,0.0,1.0,3.0
+primary,trust_pre_overall,20,Estonia,19,19.0,15.0,0.0,0,0.0,4.0,15.0
+primary,trust_pre_overall,20,Finland,11,10.0,11.0,0.0,0,1.0,0.0,10.0
+primary,trust_pre_overall,20,France,50,48.0,47.0,0.0,0,2.0,3.0,45.0
+primary,trust_pre_overall,20,Gambia,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_overall,20,Germany,114,113.0,101.0,3.0,3,1.0,12.0,98.0
+primary,trust_pre_overall,20,Greece,129,128.0,126.0,1.0,1,1.0,3.0,124.0
+primary,trust_pre_overall,20,Grenada,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_overall,20,Hungary,65,64.0,60.0,1.0,1,1.0,5.0,58.0
+primary,trust_pre_overall,20,Iceland,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,trust_pre_overall,20,India,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_overall,20,Italy,353,341.0,337.0,3.0,3,12.0,15.0,323.0
+primary,trust_pre_overall,20,Latvia,15,14.0,14.0,1.0,1,1.0,1.0,12.0
+primary,trust_pre_overall,20,Netherlands,80,78.0,71.0,0.0,0,2.0,9.0,69.0
+primary,trust_pre_overall,20,Norway,6,6.0,6.0,0.0,0,0.0,0.0,6.0
+primary,trust_pre_overall,20,Poland,439,437.0,422.0,1.0,1,2.0,17.0,419.0
+primary,trust_pre_overall,20,Portugal,583,568.0,570.0,2.0,2,15.0,11.0,555.0
+primary,trust_pre_overall,20,Qatar,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,trust_pre_overall,20,Slovenia,25,25.0,25.0,0.0,0,0.0,0.0,25.0
+primary,trust_pre_overall,20,South Korea,4,4.0,3.0,0.0,0,0.0,1.0,3.0
+primary,trust_pre_overall,20,Spain,154,148.0,141.0,0.0,0,6.0,11.0,137.0
+primary,trust_pre_overall,20,Sweden,24,23.0,21.0,0.0,0,1.0,3.0,20.0
+primary,trust_pre_overall,20,Switzerland,12,12.0,11.0,0.0,0,0.0,1.0,11.0
+primary,trust_pre_overall,20,Ukraine,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_overall,20,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_overall,20,United States of America,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_acc,5,ALL,2164,2100.0,2056.0,1661.0,1587,64.0,97.0,416.0
+primary,trust_pre_acc,5,Austria,16,15.0,14.0,9.0,9,1.0,1.0,5.0
+primary,trust_pre_acc,5,Belgium,23,22.0,19.0,20.0,17,1.0,3.0,2.0
+primary,trust_pre_acc,5,Czech Republic,28,27.0,26.0,21.0,20,1.0,1.0,6.0
+primary,trust_pre_acc,5,Denmark,4,4.0,3.0,4.0,3,0.0,1.0,0.0
+primary,trust_pre_acc,5,Estonia,19,17.0,16.0,13.0,11,2.0,2.0,4.0
+primary,trust_pre_acc,5,Finland,11,10.0,11.0,7.0,7,1.0,0.0,3.0
+primary,trust_pre_acc,5,France,50,47.0,47.0,41.0,39,3.0,3.0,5.0
+primary,trust_pre_acc,5,Gambia,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_acc,5,Germany,114,109.0,102.0,86.0,78,5.0,11.0,20.0
+primary,trust_pre_acc,5,Greece,129,125.0,126.0,103.0,100,4.0,3.0,22.0
+primary,trust_pre_acc,5,Grenada,1,1.0,0.0,1.0,0,0.0,1.0,0.0
+primary,trust_pre_acc,5,Hungary,65,63.0,61.0,47.0,44,2.0,4.0,15.0
+primary,trust_pre_acc,5,Iceland,2,2.0,2.0,2.0,2,0.0,0.0,0.0
+primary,trust_pre_acc,5,India,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_acc,5,Italy,353,343.0,336.0,284.0,270,10.0,16.0,57.0
+primary,trust_pre_acc,5,Latvia,15,14.0,14.0,12.0,12,1.0,1.0,1.0
+primary,trust_pre_acc,5,Netherlands,80,77.0,73.0,56.0,51,3.0,7.0,19.0
+primary,trust_pre_acc,5,Norway,6,6.0,6.0,5.0,5,0.0,0.0,1.0
+primary,trust_pre_acc,5,Poland,439,431.0,422.0,334.0,322,8.0,16.0,93.0
+primary,trust_pre_acc,5,Portugal,583,567.0,570.0,442.0,434,16.0,11.0,122.0
+primary,trust_pre_acc,5,Qatar,2,2.0,2.0,1.0,1,0.0,0.0,1.0
+primary,trust_pre_acc,5,Slovenia,25,25.0,25.0,19.0,19,0.0,0.0,6.0
+primary,trust_pre_acc,5,South Korea,4,4.0,3.0,2.0,2,0.0,1.0,1.0
+primary,trust_pre_acc,5,Spain,154,150.0,141.0,122.0,112,4.0,11.0,27.0
+primary,trust_pre_acc,5,Sweden,24,23.0,22.0,19.0,18,1.0,2.0,3.0
+primary,trust_pre_acc,5,Switzerland,12,11.0,11.0,8.0,8,1.0,1.0,2.0
+primary,trust_pre_acc,5,Ukraine,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_acc,5,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_acc,5,United States of America,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_acc,10,ALL,2164,2100.0,2056.0,998.0,952,64.0,97.0,1051.0
+primary,trust_pre_acc,10,Austria,16,15.0,14.0,7.0,7,1.0,1.0,7.0
+primary,trust_pre_acc,10,Belgium,23,22.0,19.0,12.0,11,1.0,3.0,8.0
+primary,trust_pre_acc,10,Czech Republic,28,27.0,26.0,13.0,12,1.0,1.0,14.0
+primary,trust_pre_acc,10,Denmark,4,4.0,3.0,4.0,3,0.0,1.0,0.0
+primary,trust_pre_acc,10,Estonia,19,17.0,16.0,9.0,8,2.0,2.0,7.0
+primary,trust_pre_acc,10,Finland,11,10.0,11.0,6.0,6,1.0,0.0,4.0
+primary,trust_pre_acc,10,France,50,47.0,47.0,25.0,24,3.0,3.0,20.0
+primary,trust_pre_acc,10,Gambia,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_acc,10,Germany,114,109.0,102.0,61.0,53,5.0,11.0,45.0
+primary,trust_pre_acc,10,Greece,129,125.0,126.0,60.0,59,4.0,3.0,63.0
+primary,trust_pre_acc,10,Grenada,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_acc,10,Hungary,65,63.0,61.0,29.0,27,2.0,4.0,32.0
+primary,trust_pre_acc,10,Iceland,2,2.0,2.0,2.0,2,0.0,0.0,0.0
+primary,trust_pre_acc,10,India,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_acc,10,Italy,353,343.0,336.0,152.0,146,10.0,16.0,181.0
+primary,trust_pre_acc,10,Latvia,15,14.0,14.0,6.0,6,1.0,1.0,7.0
+primary,trust_pre_acc,10,Netherlands,80,77.0,73.0,28.0,23,3.0,7.0,47.0
+primary,trust_pre_acc,10,Norway,6,6.0,6.0,4.0,4,0.0,0.0,2.0
+primary,trust_pre_acc,10,Poland,439,431.0,422.0,217.0,210,8.0,16.0,205.0
+primary,trust_pre_acc,10,Portugal,583,567.0,570.0,259.0,255,16.0,11.0,301.0
+primary,trust_pre_acc,10,Qatar,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,trust_pre_acc,10,Slovenia,25,25.0,25.0,10.0,10,0.0,0.0,15.0
+primary,trust_pre_acc,10,South Korea,4,4.0,3.0,1.0,1,0.0,1.0,2.0
+primary,trust_pre_acc,10,Spain,154,150.0,141.0,72.0,64,4.0,11.0,75.0
+primary,trust_pre_acc,10,Sweden,24,23.0,22.0,12.0,12,1.0,2.0,9.0
+primary,trust_pre_acc,10,Switzerland,12,11.0,11.0,6.0,6,1.0,1.0,4.0
+primary,trust_pre_acc,10,Ukraine,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_acc,10,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_acc,10,United States of America,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_acc,20,ALL,2164,2100.0,2056.0,59.0,55,64.0,97.0,1948.0
+primary,trust_pre_acc,20,Austria,16,15.0,14.0,1.0,1,1.0,1.0,13.0
+primary,trust_pre_acc,20,Belgium,23,22.0,19.0,1.0,0,1.0,3.0,19.0
+primary,trust_pre_acc,20,Czech Republic,28,27.0,26.0,1.0,1,1.0,1.0,25.0
+primary,trust_pre_acc,20,Denmark,4,4.0,3.0,0.0,0,0.0,1.0,3.0
+primary,trust_pre_acc,20,Estonia,19,17.0,16.0,0.0,0,2.0,2.0,15.0
+primary,trust_pre_acc,20,Finland,11,10.0,11.0,0.0,0,1.0,0.0,10.0
+primary,trust_pre_acc,20,France,50,47.0,47.0,2.0,2,3.0,3.0,42.0
+primary,trust_pre_acc,20,Gambia,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_acc,20,Germany,114,109.0,102.0,6.0,6,5.0,11.0,92.0
+primary,trust_pre_acc,20,Greece,129,125.0,126.0,4.0,4,4.0,3.0,118.0
+primary,trust_pre_acc,20,Grenada,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_acc,20,Hungary,65,63.0,61.0,0.0,0,2.0,4.0,59.0
+primary,trust_pre_acc,20,Iceland,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,trust_pre_acc,20,India,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_acc,20,Italy,353,343.0,336.0,6.0,5,10.0,16.0,322.0
+primary,trust_pre_acc,20,Latvia,15,14.0,14.0,0.0,0,1.0,1.0,13.0
+primary,trust_pre_acc,20,Netherlands,80,77.0,73.0,1.0,1,3.0,7.0,69.0
+primary,trust_pre_acc,20,Norway,6,6.0,6.0,0.0,0,0.0,0.0,6.0
+primary,trust_pre_acc,20,Poland,439,431.0,422.0,14.0,13,8.0,16.0,402.0
+primary,trust_pre_acc,20,Portugal,583,567.0,570.0,19.0,18,16.0,11.0,538.0
+primary,trust_pre_acc,20,Qatar,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,trust_pre_acc,20,Slovenia,25,25.0,25.0,0.0,0,0.0,0.0,25.0
+primary,trust_pre_acc,20,South Korea,4,4.0,3.0,0.0,0,0.0,1.0,3.0
+primary,trust_pre_acc,20,Spain,154,150.0,141.0,4.0,4,4.0,11.0,135.0
+primary,trust_pre_acc,20,Sweden,24,23.0,22.0,0.0,0,1.0,2.0,21.0
+primary,trust_pre_acc,20,Switzerland,12,11.0,11.0,0.0,0,1.0,1.0,10.0
+primary,trust_pre_acc,20,Ukraine,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_acc,20,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_acc,20,United States of America,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_lks,5,ALL,2164,2093.0,2054.0,1657.0,1584,71.0,99.0,410.0
+primary,trust_pre_lks,5,Austria,16,14.0,14.0,11.0,10,2.0,1.0,3.0
+primary,trust_pre_lks,5,Belgium,23,21.0,19.0,17.0,15,2.0,3.0,3.0
+primary,trust_pre_lks,5,Czech Republic,28,26.0,26.0,20.0,20,2.0,0.0,6.0
+primary,trust_pre_lks,5,Denmark,4,4.0,3.0,3.0,3,0.0,1.0,0.0
+primary,trust_pre_lks,5,Estonia,19,19.0,14.0,15.0,11,0.0,5.0,3.0
+primary,trust_pre_lks,5,Finland,11,10.0,11.0,9.0,9,1.0,0.0,1.0
+primary,trust_pre_lks,5,France,50,48.0,48.0,38.0,37,2.0,2.0,9.0
+primary,trust_pre_lks,5,Gambia,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_lks,5,Germany,114,113.0,101.0,85.0,77,1.0,13.0,23.0
+primary,trust_pre_lks,5,Greece,129,125.0,127.0,100.0,98,4.0,2.0,25.0
+primary,trust_pre_lks,5,Grenada,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_lks,5,Hungary,65,61.0,61.0,47.0,43,4.0,4.0,14.0
+primary,trust_pre_lks,5,Iceland,2,2.0,2.0,2.0,2,0.0,0.0,0.0
+primary,trust_pre_lks,5,India,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_lks,5,Italy,353,339.0,337.0,267.0,254,14.0,15.0,70.0
+primary,trust_pre_lks,5,Latvia,15,14.0,14.0,9.0,8,1.0,1.0,5.0
+primary,trust_pre_lks,5,Netherlands,80,76.0,72.0,54.0,47,4.0,8.0,21.0
+primary,trust_pre_lks,5,Norway,6,6.0,6.0,6.0,6,0.0,0.0,0.0
+primary,trust_pre_lks,5,Poland,439,425.0,421.0,337.0,323,14.0,17.0,85.0
+primary,trust_pre_lks,5,Portugal,583,569.0,571.0,461.0,456,14.0,9.0,104.0
+primary,trust_pre_lks,5,Qatar,2,2.0,2.0,2.0,2,0.0,0.0,0.0
+primary,trust_pre_lks,5,Slovenia,25,25.0,25.0,22.0,22,0.0,0.0,3.0
+primary,trust_pre_lks,5,South Korea,4,4.0,3.0,3.0,3,0.0,1.0,0.0
+primary,trust_pre_lks,5,Spain,154,150.0,140.0,115.0,105,4.0,12.0,33.0
+primary,trust_pre_lks,5,Sweden,24,23.0,22.0,21.0,20,1.0,2.0,1.0
+primary,trust_pre_lks,5,Switzerland,12,11.0,11.0,10.0,10,1.0,1.0,0.0
+primary,trust_pre_lks,5,Ukraine,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_lks,5,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_lks,5,United States of America,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_lks,10,ALL,2164,2093.0,2054.0,1012.0,972,71.0,99.0,1022.0
+primary,trust_pre_lks,10,Austria,16,14.0,14.0,11.0,10,2.0,1.0,3.0
+primary,trust_pre_lks,10,Belgium,23,21.0,19.0,11.0,10,2.0,3.0,8.0
+primary,trust_pre_lks,10,Czech Republic,28,26.0,26.0,14.0,14,2.0,0.0,12.0
+primary,trust_pre_lks,10,Denmark,4,4.0,3.0,0.0,0,0.0,1.0,3.0
+primary,trust_pre_lks,10,Estonia,19,19.0,14.0,9.0,8,0.0,5.0,6.0
+primary,trust_pre_lks,10,Finland,11,10.0,11.0,6.0,6,1.0,0.0,4.0
+primary,trust_pre_lks,10,France,50,48.0,48.0,22.0,21,2.0,2.0,25.0
+primary,trust_pre_lks,10,Gambia,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_lks,10,Germany,114,113.0,101.0,58.0,53,1.0,13.0,47.0
+primary,trust_pre_lks,10,Greece,129,125.0,127.0,61.0,60,4.0,2.0,63.0
+primary,trust_pre_lks,10,Grenada,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_lks,10,Hungary,65,61.0,61.0,33.0,30,4.0,4.0,27.0
+primary,trust_pre_lks,10,Iceland,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,trust_pre_lks,10,India,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_lks,10,Italy,353,339.0,337.0,157.0,150,14.0,15.0,174.0
+primary,trust_pre_lks,10,Latvia,15,14.0,14.0,3.0,3,1.0,1.0,10.0
+primary,trust_pre_lks,10,Netherlands,80,76.0,72.0,27.0,22,4.0,8.0,46.0
+primary,trust_pre_lks,10,Norway,6,6.0,6.0,4.0,4,0.0,0.0,2.0
+primary,trust_pre_lks,10,Poland,439,425.0,421.0,203.0,197,14.0,17.0,211.0
+primary,trust_pre_lks,10,Portugal,583,569.0,571.0,294.0,290,14.0,9.0,270.0
+primary,trust_pre_lks,10,Qatar,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,trust_pre_lks,10,Slovenia,25,25.0,25.0,10.0,10,0.0,0.0,15.0
+primary,trust_pre_lks,10,South Korea,4,4.0,3.0,2.0,2,0.0,1.0,1.0
+primary,trust_pre_lks,10,Spain,154,150.0,140.0,65.0,60,4.0,12.0,78.0
+primary,trust_pre_lks,10,Sweden,24,23.0,22.0,13.0,13,1.0,2.0,8.0
+primary,trust_pre_lks,10,Switzerland,12,11.0,11.0,7.0,7,1.0,1.0,3.0
+primary,trust_pre_lks,10,Ukraine,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,trust_pre_lks,10,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_lks,10,United States of America,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_lks,20,ALL,2164,2093.0,2054.0,71.0,69,71.0,99.0,1925.0
+primary,trust_pre_lks,20,Austria,16,14.0,14.0,1.0,1,2.0,1.0,12.0
+primary,trust_pre_lks,20,Belgium,23,21.0,19.0,0.0,0,2.0,3.0,18.0
+primary,trust_pre_lks,20,Czech Republic,28,26.0,26.0,1.0,1,2.0,0.0,25.0
+primary,trust_pre_lks,20,Denmark,4,4.0,3.0,0.0,0,0.0,1.0,3.0
+primary,trust_pre_lks,20,Estonia,19,19.0,14.0,2.0,2,0.0,5.0,12.0
+primary,trust_pre_lks,20,Finland,11,10.0,11.0,0.0,0,1.0,0.0,10.0
+primary,trust_pre_lks,20,France,50,48.0,48.0,2.0,2,2.0,2.0,44.0
+primary,trust_pre_lks,20,Gambia,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_lks,20,Germany,114,113.0,101.0,6.0,5,1.0,13.0,95.0
+primary,trust_pre_lks,20,Greece,129,125.0,127.0,2.0,2,4.0,2.0,121.0
+primary,trust_pre_lks,20,Grenada,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_lks,20,Hungary,65,61.0,61.0,2.0,2,4.0,4.0,55.0
+primary,trust_pre_lks,20,Iceland,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,trust_pre_lks,20,India,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_lks,20,Italy,353,339.0,337.0,13.0,13,14.0,15.0,311.0
+primary,trust_pre_lks,20,Latvia,15,14.0,14.0,0.0,0,1.0,1.0,13.0
+primary,trust_pre_lks,20,Netherlands,80,76.0,72.0,4.0,3,4.0,8.0,65.0
+primary,trust_pre_lks,20,Norway,6,6.0,6.0,0.0,0,0.0,0.0,6.0
+primary,trust_pre_lks,20,Poland,439,425.0,421.0,17.0,17,14.0,17.0,391.0
+primary,trust_pre_lks,20,Portugal,583,569.0,571.0,16.0,16,14.0,9.0,544.0
+primary,trust_pre_lks,20,Qatar,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,trust_pre_lks,20,Slovenia,25,25.0,25.0,3.0,3,0.0,0.0,22.0
+primary,trust_pre_lks,20,South Korea,4,4.0,3.0,0.0,0,0.0,1.0,3.0
+primary,trust_pre_lks,20,Spain,154,150.0,140.0,1.0,1,4.0,12.0,137.0
+primary,trust_pre_lks,20,Sweden,24,23.0,22.0,0.0,0,1.0,2.0,21.0
+primary,trust_pre_lks,20,Switzerland,12,11.0,11.0,1.0,1,1.0,1.0,9.0
+primary,trust_pre_lks,20,Ukraine,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,trust_pre_lks,20,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,trust_pre_lks,20,United States of America,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_delegate,5,ALL,2164,2052.0,2055.0,1637.0,1567,112.0,101.0,384.0
+primary,accept_pre_delegate,5,Austria,16,15.0,14.0,13.0,12,1.0,1.0,2.0
+primary,accept_pre_delegate,5,Belgium,23,22.0,19.0,18.0,16,1.0,4.0,2.0
+primary,accept_pre_delegate,5,Czech Republic,28,27.0,26.0,23.0,22,1.0,1.0,4.0
+primary,accept_pre_delegate,5,Denmark,4,4.0,3.0,3.0,3,0.0,1.0,0.0
+primary,accept_pre_delegate,5,Estonia,19,18.0,16.0,11.0,9,1.0,3.0,6.0
+primary,accept_pre_delegate,5,Finland,11,9.0,11.0,8.0,8,2.0,0.0,1.0
+primary,accept_pre_delegate,5,France,50,48.0,46.0,42.0,39,2.0,4.0,5.0
+primary,accept_pre_delegate,5,Gambia,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_delegate,5,Germany,114,109.0,102.0,88.0,82,5.0,11.0,16.0
+primary,accept_pre_delegate,5,Greece,129,117.0,125.0,91.0,87,12.0,4.0,26.0
+primary,accept_pre_delegate,5,Grenada,1,1.0,0.0,1.0,0,0.0,1.0,0.0
+primary,accept_pre_delegate,5,Hungary,65,63.0,61.0,49.0,45,2.0,4.0,14.0
+primary,accept_pre_delegate,5,Iceland,2,2.0,2.0,2.0,2,0.0,0.0,0.0
+primary,accept_pre_delegate,5,India,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_delegate,5,Italy,353,330.0,337.0,269.0,258,23.0,15.0,57.0
+primary,accept_pre_delegate,5,Latvia,15,14.0,14.0,10.0,9,1.0,1.0,4.0
+primary,accept_pre_delegate,5,Netherlands,80,74.0,73.0,55.0,51,6.0,7.0,16.0
+primary,accept_pre_delegate,5,Norway,6,6.0,6.0,6.0,6,0.0,0.0,0.0
+primary,accept_pre_delegate,5,Poland,439,420.0,421.0,329.0,319,19.0,18.0,83.0
+primary,accept_pre_delegate,5,Portugal,583,560.0,570.0,447.0,438,23.0,12.0,110.0
+primary,accept_pre_delegate,5,Qatar,2,2.0,2.0,2.0,2,0.0,0.0,0.0
+primary,accept_pre_delegate,5,Slovenia,25,24.0,25.0,16.0,16,1.0,0.0,8.0
+primary,accept_pre_delegate,5,South Korea,4,4.0,3.0,4.0,3,0.0,1.0,0.0
+primary,accept_pre_delegate,5,Spain,154,146.0,142.0,120.0,111,8.0,10.0,25.0
+primary,accept_pre_delegate,5,Sweden,24,21.0,22.0,18.0,17,3.0,1.0,3.0
+primary,accept_pre_delegate,5,Switzerland,12,11.0,11.0,9.0,9,1.0,1.0,1.0
+primary,accept_pre_delegate,5,Ukraine,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_delegate,5,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,accept_pre_delegate,5,United States of America,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_delegate,10,ALL,2164,2052.0,2055.0,821.0,783,112.0,101.0,1168.0
+primary,accept_pre_delegate,10,Austria,16,15.0,14.0,4.0,3,1.0,1.0,11.0
+primary,accept_pre_delegate,10,Belgium,23,22.0,19.0,8.0,8,1.0,4.0,10.0
+primary,accept_pre_delegate,10,Czech Republic,28,27.0,26.0,12.0,11,1.0,1.0,15.0
+primary,accept_pre_delegate,10,Denmark,4,4.0,3.0,2.0,2,0.0,1.0,1.0
+primary,accept_pre_delegate,10,Estonia,19,18.0,16.0,7.0,5,1.0,3.0,10.0
+primary,accept_pre_delegate,10,Finland,11,9.0,11.0,3.0,3,2.0,0.0,6.0
+primary,accept_pre_delegate,10,France,50,48.0,46.0,18.0,16,2.0,4.0,28.0
+primary,accept_pre_delegate,10,Gambia,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_delegate,10,Germany,114,109.0,102.0,34.0,32,5.0,11.0,66.0
+primary,accept_pre_delegate,10,Greece,129,117.0,125.0,38.0,35,12.0,4.0,78.0
+primary,accept_pre_delegate,10,Grenada,1,1.0,0.0,1.0,0,0.0,1.0,0.0
+primary,accept_pre_delegate,10,Hungary,65,63.0,61.0,27.0,24,2.0,4.0,35.0
+primary,accept_pre_delegate,10,Iceland,2,2.0,2.0,2.0,2,0.0,0.0,0.0
+primary,accept_pre_delegate,10,India,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_delegate,10,Italy,353,330.0,337.0,139.0,134,23.0,15.0,181.0
+primary,accept_pre_delegate,10,Latvia,15,14.0,14.0,5.0,5,1.0,1.0,8.0
+primary,accept_pre_delegate,10,Netherlands,80,74.0,73.0,30.0,28,6.0,7.0,39.0
+primary,accept_pre_delegate,10,Norway,6,6.0,6.0,4.0,4,0.0,0.0,2.0
+primary,accept_pre_delegate,10,Poland,439,420.0,421.0,159.0,151,19.0,18.0,251.0
+primary,accept_pre_delegate,10,Portugal,583,560.0,570.0,238.0,232,23.0,12.0,316.0
+primary,accept_pre_delegate,10,Qatar,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,accept_pre_delegate,10,Slovenia,25,24.0,25.0,10.0,10,1.0,0.0,14.0
+primary,accept_pre_delegate,10,South Korea,4,4.0,3.0,1.0,1,0.0,1.0,2.0
+primary,accept_pre_delegate,10,Spain,154,146.0,142.0,63.0,61,8.0,10.0,75.0
+primary,accept_pre_delegate,10,Sweden,24,21.0,22.0,8.0,8,3.0,1.0,12.0
+primary,accept_pre_delegate,10,Switzerland,12,11.0,11.0,6.0,6,1.0,1.0,4.0
+primary,accept_pre_delegate,10,Ukraine,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_delegate,10,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,accept_pre_delegate,10,United States of America,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_delegate,20,ALL,2164,2052.0,2055.0,6.0,6,112.0,101.0,1945.0
+primary,accept_pre_delegate,20,Austria,16,15.0,14.0,0.0,0,1.0,1.0,14.0
+primary,accept_pre_delegate,20,Belgium,23,22.0,19.0,0.0,0,1.0,4.0,18.0
+primary,accept_pre_delegate,20,Czech Republic,28,27.0,26.0,0.0,0,1.0,1.0,26.0
+primary,accept_pre_delegate,20,Denmark,4,4.0,3.0,0.0,0,0.0,1.0,3.0
+primary,accept_pre_delegate,20,Estonia,19,18.0,16.0,0.0,0,1.0,3.0,15.0
+primary,accept_pre_delegate,20,Finland,11,9.0,11.0,0.0,0,2.0,0.0,9.0
+primary,accept_pre_delegate,20,France,50,48.0,46.0,0.0,0,2.0,4.0,44.0
+primary,accept_pre_delegate,20,Gambia,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_delegate,20,Germany,114,109.0,102.0,0.0,0,5.0,11.0,98.0
+primary,accept_pre_delegate,20,Greece,129,117.0,125.0,0.0,0,12.0,4.0,113.0
+primary,accept_pre_delegate,20,Grenada,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,accept_pre_delegate,20,Hungary,65,63.0,61.0,1.0,1,2.0,4.0,58.0
+primary,accept_pre_delegate,20,Iceland,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,accept_pre_delegate,20,India,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_delegate,20,Italy,353,330.0,337.0,1.0,1,23.0,15.0,314.0
+primary,accept_pre_delegate,20,Latvia,15,14.0,14.0,0.0,0,1.0,1.0,13.0
+primary,accept_pre_delegate,20,Netherlands,80,74.0,73.0,0.0,0,6.0,7.0,67.0
+primary,accept_pre_delegate,20,Norway,6,6.0,6.0,0.0,0,0.0,0.0,6.0
+primary,accept_pre_delegate,20,Poland,439,420.0,421.0,1.0,1,19.0,18.0,401.0
+primary,accept_pre_delegate,20,Portugal,583,560.0,570.0,2.0,2,23.0,12.0,546.0
+primary,accept_pre_delegate,20,Qatar,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,accept_pre_delegate,20,Slovenia,25,24.0,25.0,0.0,0,1.0,0.0,24.0
+primary,accept_pre_delegate,20,South Korea,4,4.0,3.0,0.0,0,0.0,1.0,3.0
+primary,accept_pre_delegate,20,Spain,154,146.0,142.0,1.0,1,8.0,10.0,135.0
+primary,accept_pre_delegate,20,Sweden,24,21.0,22.0,0.0,0,3.0,1.0,20.0
+primary,accept_pre_delegate,20,Switzerland,12,11.0,11.0,0.0,0,1.0,1.0,10.0
+primary,accept_pre_delegate,20,Ukraine,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_delegate,20,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,accept_pre_delegate,20,United States of America,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_monitor_raw,5,ALL,2164,1365.0,2053.0,1068.0,1012,799.0,73.0,280.0
+primary,accept_pre_monitor_raw,5,Austria,16,9.0,14.0,7.0,6,7.0,2.0,1.0
+primary,accept_pre_monitor_raw,5,Belgium,23,19.0,19.0,16.0,13,4.0,4.0,2.0
+primary,accept_pre_monitor_raw,5,Czech Republic,28,17.0,26.0,14.0,14,11.0,0.0,3.0
+primary,accept_pre_monitor_raw,5,Denmark,4,2.0,3.0,1.0,1,2.0,0.0,1.0
+primary,accept_pre_monitor_raw,5,Estonia,19,11.0,14.0,10.0,8,8.0,2.0,1.0
+primary,accept_pre_monitor_raw,5,Finland,11,5.0,11.0,5.0,5,6.0,0.0,0.0
+primary,accept_pre_monitor_raw,5,France,50,30.0,48.0,22.0,21,20.0,1.0,8.0
+primary,accept_pre_monitor_raw,5,Gambia,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_monitor_raw,5,Germany,114,66.0,101.0,56.0,51,48.0,6.0,9.0
+primary,accept_pre_monitor_raw,5,Greece,129,74.0,126.0,57.0,55,55.0,2.0,17.0
+primary,accept_pre_monitor_raw,5,Grenada,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,accept_pre_monitor_raw,5,Hungary,65,34.0,62.0,20.0,20,31.0,2.0,12.0
+primary,accept_pre_monitor_raw,5,Iceland,2,0.0,2.0,0.0,0,2.0,0.0,0.0
+primary,accept_pre_monitor_raw,5,India,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_monitor_raw,5,Italy,353,236.0,336.0,192.0,182,117.0,13.0,41.0
+primary,accept_pre_monitor_raw,5,Latvia,15,7.0,14.0,5.0,4,8.0,1.0,2.0
+primary,accept_pre_monitor_raw,5,Netherlands,80,45.0,72.0,36.0,32,35.0,5.0,8.0
+primary,accept_pre_monitor_raw,5,Norway,6,3.0,6.0,3.0,3,3.0,0.0,0.0
+primary,accept_pre_monitor_raw,5,Poland,439,282.0,421.0,214.0,204,157.0,13.0,65.0
+primary,accept_pre_monitor_raw,5,Portugal,583,369.0,569.0,292.0,284,214.0,10.0,75.0
+primary,accept_pre_monitor_raw,5,Qatar,2,2.0,2.0,2.0,2,0.0,0.0,0.0
+primary,accept_pre_monitor_raw,5,Slovenia,25,17.0,25.0,12.0,12,8.0,0.0,5.0
+primary,accept_pre_monitor_raw,5,South Korea,4,2.0,3.0,1.0,1,2.0,0.0,1.0
+primary,accept_pre_monitor_raw,5,Spain,154,115.0,142.0,90.0,81,39.0,10.0,24.0
+primary,accept_pre_monitor_raw,5,Sweden,24,10.0,22.0,8.0,8,14.0,0.0,2.0
+primary,accept_pre_monitor_raw,5,Switzerland,12,5.0,11.0,3.0,3,7.0,0.0,2.0
+primary,accept_pre_monitor_raw,5,Ukraine,1,0.0,1.0,0.0,0,1.0,0.0,0.0
+primary,accept_pre_monitor_raw,5,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,accept_pre_monitor_raw,5,United States of America,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_monitor_raw,10,ALL,2164,1365.0,2053.0,721.0,684,799.0,73.0,608.0
+primary,accept_pre_monitor_raw,10,Austria,16,9.0,14.0,3.0,3,7.0,2.0,4.0
+primary,accept_pre_monitor_raw,10,Belgium,23,19.0,19.0,12.0,10,4.0,4.0,5.0
+primary,accept_pre_monitor_raw,10,Czech Republic,28,17.0,26.0,9.0,9,11.0,0.0,8.0
+primary,accept_pre_monitor_raw,10,Denmark,4,2.0,3.0,0.0,0,2.0,0.0,2.0
+primary,accept_pre_monitor_raw,10,Estonia,19,11.0,14.0,7.0,5,8.0,2.0,4.0
+primary,accept_pre_monitor_raw,10,Finland,11,5.0,11.0,4.0,4,6.0,0.0,1.0
+primary,accept_pre_monitor_raw,10,France,50,30.0,48.0,16.0,15,20.0,1.0,14.0
+primary,accept_pre_monitor_raw,10,Gambia,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_monitor_raw,10,Germany,114,66.0,101.0,40.0,36,48.0,6.0,24.0
+primary,accept_pre_monitor_raw,10,Greece,129,74.0,126.0,33.0,31,55.0,2.0,41.0
+primary,accept_pre_monitor_raw,10,Grenada,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,accept_pre_monitor_raw,10,Hungary,65,34.0,62.0,15.0,15,31.0,2.0,17.0
+primary,accept_pre_monitor_raw,10,Iceland,2,0.0,2.0,0.0,0,2.0,0.0,0.0
+primary,accept_pre_monitor_raw,10,India,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_monitor_raw,10,Italy,353,236.0,336.0,130.0,124,117.0,13.0,99.0
+primary,accept_pre_monitor_raw,10,Latvia,15,7.0,14.0,4.0,3,8.0,1.0,3.0
+primary,accept_pre_monitor_raw,10,Netherlands,80,45.0,72.0,29.0,26,35.0,5.0,14.0
+primary,accept_pre_monitor_raw,10,Norway,6,3.0,6.0,2.0,2,3.0,0.0,1.0
+primary,accept_pre_monitor_raw,10,Poland,439,282.0,421.0,139.0,134,157.0,13.0,135.0
+primary,accept_pre_monitor_raw,10,Portugal,583,369.0,569.0,199.0,193,214.0,10.0,166.0
+primary,accept_pre_monitor_raw,10,Qatar,2,2.0,2.0,1.0,1,0.0,0.0,1.0
+primary,accept_pre_monitor_raw,10,Slovenia,25,17.0,25.0,10.0,10,8.0,0.0,7.0
+primary,accept_pre_monitor_raw,10,South Korea,4,2.0,3.0,1.0,1,2.0,0.0,1.0
+primary,accept_pre_monitor_raw,10,Spain,154,115.0,142.0,57.0,52,39.0,10.0,53.0
+primary,accept_pre_monitor_raw,10,Sweden,24,10.0,22.0,5.0,5,14.0,0.0,5.0
+primary,accept_pre_monitor_raw,10,Switzerland,12,5.0,11.0,3.0,3,7.0,0.0,2.0
+primary,accept_pre_monitor_raw,10,Ukraine,1,0.0,1.0,0.0,0,1.0,0.0,0.0
+primary,accept_pre_monitor_raw,10,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,accept_pre_monitor_raw,10,United States of America,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_monitor_raw,20,ALL,2164,1365.0,2053.0,26.0,26,799.0,73.0,1266.0
+primary,accept_pre_monitor_raw,20,Austria,16,9.0,14.0,0.0,0,7.0,2.0,7.0
+primary,accept_pre_monitor_raw,20,Belgium,23,19.0,19.0,0.0,0,4.0,4.0,15.0
+primary,accept_pre_monitor_raw,20,Czech Republic,28,17.0,26.0,1.0,1,11.0,0.0,16.0
+primary,accept_pre_monitor_raw,20,Denmark,4,2.0,3.0,0.0,0,2.0,0.0,2.0
+primary,accept_pre_monitor_raw,20,Estonia,19,11.0,14.0,0.0,0,8.0,2.0,9.0
+primary,accept_pre_monitor_raw,20,Finland,11,5.0,11.0,0.0,0,6.0,0.0,5.0
+primary,accept_pre_monitor_raw,20,France,50,30.0,48.0,0.0,0,20.0,1.0,29.0
+primary,accept_pre_monitor_raw,20,Gambia,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_monitor_raw,20,Germany,114,66.0,101.0,1.0,1,48.0,6.0,59.0
+primary,accept_pre_monitor_raw,20,Greece,129,74.0,126.0,1.0,1,55.0,2.0,71.0
+primary,accept_pre_monitor_raw,20,Grenada,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,accept_pre_monitor_raw,20,Hungary,65,34.0,62.0,0.0,0,31.0,2.0,32.0
+primary,accept_pre_monitor_raw,20,Iceland,2,0.0,2.0,0.0,0,2.0,0.0,0.0
+primary,accept_pre_monitor_raw,20,India,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_monitor_raw,20,Italy,353,236.0,336.0,6.0,6,117.0,13.0,217.0
+primary,accept_pre_monitor_raw,20,Latvia,15,7.0,14.0,0.0,0,8.0,1.0,6.0
+primary,accept_pre_monitor_raw,20,Netherlands,80,45.0,72.0,1.0,1,35.0,5.0,39.0
+primary,accept_pre_monitor_raw,20,Norway,6,3.0,6.0,0.0,0,3.0,0.0,3.0
+primary,accept_pre_monitor_raw,20,Poland,439,282.0,421.0,6.0,6,157.0,13.0,263.0
+primary,accept_pre_monitor_raw,20,Portugal,583,369.0,569.0,6.0,6,214.0,10.0,353.0
+primary,accept_pre_monitor_raw,20,Qatar,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,accept_pre_monitor_raw,20,Slovenia,25,17.0,25.0,1.0,1,8.0,0.0,16.0
+primary,accept_pre_monitor_raw,20,South Korea,4,2.0,3.0,0.0,0,2.0,0.0,2.0
+primary,accept_pre_monitor_raw,20,Spain,154,115.0,142.0,1.0,1,39.0,10.0,104.0
+primary,accept_pre_monitor_raw,20,Sweden,24,10.0,22.0,0.0,0,14.0,0.0,10.0
+primary,accept_pre_monitor_raw,20,Switzerland,12,5.0,11.0,1.0,1,7.0,0.0,4.0
+primary,accept_pre_monitor_raw,20,Ukraine,1,0.0,1.0,0.0,0,1.0,0.0,0.0
+primary,accept_pre_monitor_raw,20,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,accept_pre_monitor_raw,20,United States of America,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_distract,5,ALL,2164,1782.0,2058.0,1444.0,1384,382.0,80.0,318.0
+primary,accept_pre_distract,5,Austria,16,13.0,14.0,8.0,7,3.0,2.0,4.0
+primary,accept_pre_distract,5,Belgium,23,19.0,19.0,12.0,10,4.0,3.0,6.0
+primary,accept_pre_distract,5,Czech Republic,28,23.0,26.0,19.0,19,5.0,0.0,4.0
+primary,accept_pre_distract,5,Denmark,4,2.0,3.0,2.0,2,2.0,0.0,0.0
+primary,accept_pre_distract,5,Estonia,19,18.0,16.0,13.0,11,1.0,3.0,4.0
+primary,accept_pre_distract,5,Finland,11,10.0,11.0,10.0,10,1.0,0.0,0.0
+primary,accept_pre_distract,5,France,50,35.0,48.0,27.0,26,15.0,1.0,8.0
+primary,accept_pre_distract,5,Gambia,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_distract,5,Germany,114,99.0,100.0,79.0,71,15.0,11.0,17.0
+primary,accept_pre_distract,5,Greece,129,98.0,126.0,85.0,83,31.0,3.0,12.0
+primary,accept_pre_distract,5,Grenada,1,1.0,0.0,1.0,0,0.0,1.0,0.0
+primary,accept_pre_distract,5,Hungary,65,54.0,62.0,42.0,41,11.0,2.0,11.0
+primary,accept_pre_distract,5,Iceland,2,2.0,2.0,2.0,2,0.0,0.0,0.0
+primary,accept_pre_distract,5,India,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_distract,5,Italy,353,274.0,341.0,228.0,220,79.0,9.0,45.0
+primary,accept_pre_distract,5,Latvia,15,12.0,14.0,10.0,9,3.0,1.0,2.0
+primary,accept_pre_distract,5,Netherlands,80,63.0,72.0,53.0,50,17.0,5.0,8.0
+primary,accept_pre_distract,5,Norway,6,6.0,6.0,6.0,6,0.0,0.0,0.0
+primary,accept_pre_distract,5,Poland,439,392.0,422.0,308.0,296,47.0,15.0,81.0
+primary,accept_pre_distract,5,Portugal,583,486.0,570.0,399.0,389,97.0,13.0,84.0
+primary,accept_pre_distract,5,Qatar,2,2.0,2.0,2.0,2,0.0,0.0,0.0
+primary,accept_pre_distract,5,Slovenia,25,23.0,25.0,17.0,17,2.0,0.0,6.0
+primary,accept_pre_distract,5,South Korea,4,3.0,3.0,3.0,2,1.0,1.0,0.0
+primary,accept_pre_distract,5,Spain,154,117.0,139.0,94.0,89,37.0,8.0,20.0
+primary,accept_pre_distract,5,Sweden,24,17.0,22.0,12.0,11,7.0,1.0,5.0
+primary,accept_pre_distract,5,Switzerland,12,8.0,11.0,7.0,7,4.0,0.0,1.0
+primary,accept_pre_distract,5,Ukraine,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_distract,5,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,1.0,0,0.0,1.0,0.0
+primary,accept_pre_distract,5,United States of America,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_distract,10,ALL,2164,1782.0,2058.0,546.0,532,382.0,80.0,1170.0
+primary,accept_pre_distract,10,Austria,16,13.0,14.0,2.0,2,3.0,2.0,9.0
+primary,accept_pre_distract,10,Belgium,23,19.0,19.0,3.0,3,4.0,3.0,13.0
+primary,accept_pre_distract,10,Czech Republic,28,23.0,26.0,6.0,6,5.0,0.0,17.0
+primary,accept_pre_distract,10,Denmark,4,2.0,3.0,0.0,0,2.0,0.0,2.0
+primary,accept_pre_distract,10,Estonia,19,18.0,16.0,5.0,4,1.0,3.0,11.0
+primary,accept_pre_distract,10,Finland,11,10.0,11.0,3.0,3,1.0,0.0,7.0
+primary,accept_pre_distract,10,France,50,35.0,48.0,14.0,14,15.0,1.0,20.0
+primary,accept_pre_distract,10,Gambia,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_distract,10,Germany,114,99.0,100.0,25.0,21,15.0,11.0,67.0
+primary,accept_pre_distract,10,Greece,129,98.0,126.0,28.0,28,31.0,3.0,67.0
+primary,accept_pre_distract,10,Grenada,1,1.0,0.0,1.0,0,0.0,1.0,0.0
+primary,accept_pre_distract,10,Hungary,65,54.0,62.0,14.0,14,11.0,2.0,38.0
+primary,accept_pre_distract,10,Iceland,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,accept_pre_distract,10,India,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_distract,10,Italy,353,274.0,341.0,103.0,101,79.0,9.0,164.0
+primary,accept_pre_distract,10,Latvia,15,12.0,14.0,3.0,3,3.0,1.0,8.0
+primary,accept_pre_distract,10,Netherlands,80,63.0,72.0,27.0,26,17.0,5.0,32.0
+primary,accept_pre_distract,10,Norway,6,6.0,6.0,0.0,0,0.0,0.0,6.0
+primary,accept_pre_distract,10,Poland,439,392.0,422.0,107.0,105,47.0,15.0,272.0
+primary,accept_pre_distract,10,Portugal,583,486.0,570.0,153.0,151,97.0,13.0,322.0
+primary,accept_pre_distract,10,Qatar,2,2.0,2.0,2.0,2,0.0,0.0,0.0
+primary,accept_pre_distract,10,Slovenia,25,23.0,25.0,5.0,5,2.0,0.0,18.0
+primary,accept_pre_distract,10,South Korea,4,3.0,3.0,1.0,1,1.0,1.0,1.0
+primary,accept_pre_distract,10,Spain,154,117.0,139.0,32.0,32,37.0,8.0,77.0
+primary,accept_pre_distract,10,Sweden,24,17.0,22.0,6.0,6,7.0,1.0,10.0
+primary,accept_pre_distract,10,Switzerland,12,8.0,11.0,2.0,2,4.0,0.0,6.0
+primary,accept_pre_distract,10,Ukraine,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_distract,10,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,1.0,0,0.0,1.0,0.0
+primary,accept_pre_distract,10,United States of America,1,1.0,1.0,1.0,1,0.0,0.0,0.0
+primary,accept_pre_distract,20,ALL,2164,1782.0,2058.0,0.0,0,382.0,80.0,1702.0
+primary,accept_pre_distract,20,Austria,16,13.0,14.0,0.0,0,3.0,2.0,11.0
+primary,accept_pre_distract,20,Belgium,23,19.0,19.0,0.0,0,4.0,3.0,16.0
+primary,accept_pre_distract,20,Czech Republic,28,23.0,26.0,0.0,0,5.0,0.0,23.0
+primary,accept_pre_distract,20,Denmark,4,2.0,3.0,0.0,0,2.0,0.0,2.0
+primary,accept_pre_distract,20,Estonia,19,18.0,16.0,0.0,0,1.0,3.0,15.0
+primary,accept_pre_distract,20,Finland,11,10.0,11.0,0.0,0,1.0,0.0,10.0
+primary,accept_pre_distract,20,France,50,35.0,48.0,0.0,0,15.0,1.0,34.0
+primary,accept_pre_distract,20,Gambia,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_distract,20,Germany,114,99.0,100.0,0.0,0,15.0,11.0,88.0
+primary,accept_pre_distract,20,Greece,129,98.0,126.0,0.0,0,31.0,3.0,95.0
+primary,accept_pre_distract,20,Grenada,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,accept_pre_distract,20,Hungary,65,54.0,62.0,0.0,0,11.0,2.0,52.0
+primary,accept_pre_distract,20,Iceland,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,accept_pre_distract,20,India,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_distract,20,Italy,353,274.0,341.0,0.0,0,79.0,9.0,265.0
+primary,accept_pre_distract,20,Latvia,15,12.0,14.0,0.0,0,3.0,1.0,11.0
+primary,accept_pre_distract,20,Netherlands,80,63.0,72.0,0.0,0,17.0,5.0,58.0
+primary,accept_pre_distract,20,Norway,6,6.0,6.0,0.0,0,0.0,0.0,6.0
+primary,accept_pre_distract,20,Poland,439,392.0,422.0,0.0,0,47.0,15.0,377.0
+primary,accept_pre_distract,20,Portugal,583,486.0,570.0,0.0,0,97.0,13.0,473.0
+primary,accept_pre_distract,20,Qatar,2,2.0,2.0,0.0,0,0.0,0.0,2.0
+primary,accept_pre_distract,20,Slovenia,25,23.0,25.0,0.0,0,2.0,0.0,23.0
+primary,accept_pre_distract,20,South Korea,4,3.0,3.0,0.0,0,1.0,1.0,2.0
+primary,accept_pre_distract,20,Spain,154,117.0,139.0,0.0,0,37.0,8.0,109.0
+primary,accept_pre_distract,20,Sweden,24,17.0,22.0,0.0,0,7.0,1.0,16.0
+primary,accept_pre_distract,20,Switzerland,12,8.0,11.0,0.0,0,4.0,0.0,8.0
+primary,accept_pre_distract,20,Ukraine,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+primary,accept_pre_distract,20,United Kingdom of Great Britain and Northern Ireland,1,1.0,0.0,0.0,0,0.0,1.0,0.0
+primary,accept_pre_distract,20,United States of America,1,1.0,1.0,0.0,0,0.0,0.0,1.0
+dose,trust_pre_acc,10,ALL,2164,,,,72,,,
+dose,trust_pre_lks,10,ALL,2164,,,,92,,,
+joint,joint_acc_lks,10,ALL,2164,,,,0,,,

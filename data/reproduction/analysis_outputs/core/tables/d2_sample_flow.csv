@@ -1,0 +1,11 @@
+measure,n
+raw_respondents,2235
+completed_licensed,2164
+all_countries,29
+respondents_with_nonzero_risk,2164
+assigned_events,34624
+events_with_nonzero_risk,34566
+administered_window_slots,181776
+zero_no_operation_windows,1810
+valid_nonzero_risk_ratings,179966
+duration_flag_sensitivity_only,2033

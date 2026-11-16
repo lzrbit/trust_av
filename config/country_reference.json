@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "analysis": "country-reference",
+  "manuscript_targets": [
+    "main Fig. 2g (grey reference bars and median ticks)",
+    "Supplementary Section S12",
+    "Supplementary Table S23"
+  ],
+  "frozen_plan": {
+    "status": "frozen_before_computation",
+    "created_utc": "2026-11-15T11:44:15.381773+00:00",
+    "original_plan_sha256": "bff6cfc7a9868ed5903bd13974bf95c713131f0203765337a8d8dbb45329965d",
+    "question": "How similar to the rest of the sample is the scenario-centred profile of a random group of participants of the same size as each country sample? This gives the correlation expected from sampling variation alone under the shared stimulus library.",
+    "estimand_observed": "Reproduce the saved shape_r exactly as analyse_dynamics.py: country profile = position-wise mean of available participant profiles; reference = position-wise mean of all participants outside the country; both centred within scenario; Pearson r over finite positions (needs >3 finite and nonzero SD).",
+    "reference_distribution": "For each country size n, draw 2000 subsets of n participants uniformly without replacement from all 2164 participants (country labels ignored), compute the same r between the subset profile and the profile of all remaining participants. Seed 20261115; one RNG stream per distinct n in descending order of n.",
+    "summaries": "2.5th, 50th and 97.5th percentiles of the reference r; percentile rank of the observed r (share of reference r <= observed); flag observed below the 2.5th percentile. Undefined reference correlations are counted and dropped.",
+    "interpretation_limits": [
+      "A reference interval for sampling variation of group size n under the observed stimulus assignment; not a test of cultural difference and not a correction for respondent composition.",
+      "Countries are not random samples of participants, so departures can reflect composition as well as nationality-related differences."
+    ]
+  },
+  "seed": 20261115,
+  "draws_per_size": 2000,
+  "observed_reproduction_atol": 1e-12,
+  "large_sample_threshold": 30,
+  "inputs": {
+    "participants": "data/participants.parquet",
+    "windows": "data/windows.parquet",
+    "observed": "workspace/outputs/core/tables/a2_country_shape_similarity.csv"
+  },
+  "outputs": {
+    "table": "outputs/country_reference/tables/country_shape_random_group_reference.csv",
+    "report": "outputs/country_reference/reports/country_shape_reference_report.json"
+  }
+}

@@ -8,7 +8,7 @@ STAGES={r['id']:Path(r['script']).name for r in SPECS}
 
 def main():
  p=argparse.ArgumentParser(description=__doc__)
- p.add_argument('stages',nargs='*',choices=list(STAGES))
+ p.add_argument('stages',nargs='*',metavar='stage',help='One or more of: '+', '.join(STAGES))
  p.add_argument('--workspace',type=Path,default=ROOT/'work',help='Private output workspace, never intended for publication.')
  p.add_argument('--data-dir',type=Path,help='Private directory containing derived parquet inputs.')
  p.add_argument('--parameter-xlsx',type=Path,help='Optional original stimulus parameter workbook, read-only.')
@@ -19,6 +19,8 @@ def main():
   for k,v in STAGES.items():print(f'{k:22s} analysis/{v}')
   return
  if not args.stages:p.error('Specify one or more stages, or --list. See README for dependencies.')
+ unknown=[s for s in args.stages if s not in STAGES]
+ if unknown:p.error('unknown stage(s): '+', '.join(unknown))
  env=os.environ.copy();env['TRUST_AV_WORKSPACE']=str(args.workspace.expanduser().resolve())
  if args.data_dir:env['TRUST_AV_DATA_DIR']=str(args.data_dir.expanduser().resolve())
  if args.parameter_xlsx:env['TRUST_AV_PARAMETER_XLSX']=str(args.parameter_xlsx.expanduser().resolve())

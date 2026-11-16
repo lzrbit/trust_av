@@ -1,0 +1,30 @@
+country,n_participants,stimulus_adjusted_difference,ci_low,ci_high,interpretation
+Portugal,583,0.12739407664605423,0.044225618252649535,0.22136936817319552,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Poland,439,-0.3921356908825152,-0.47871462124776964,-0.3036715505690065,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Italy,353,-0.007686166847933326,-0.12166650618524238,0.11147121578061016,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Spain,154,0.15340245885756543,-0.004845317927695978,0.31996951606622787,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Greece,129,0.03789805514074762,-0.16116302926639062,0.2620781007211822,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Germany,114,0.286372758596464,0.10862201144559477,0.47275871663515384,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Netherlands,80,0.12887383404999114,-0.054715323112020806,0.3036276551688449,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Hungary,65,-0.2951023749736155,-0.5200833954150403,-0.0578867066096701,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+France,50,0.569046608838866,0.285494651318552,0.8634529286388393,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Czech Republic,28,-0.3094394805790541,-0.5963452994966378,-0.001827842363894815,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Slovenia,25,0.015577911435699626,-0.3082757301443233,0.3761071212471501,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Sweden,24,0.2620498921968399,-0.17574739840161796,0.7970153916173525,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Belgium,23,0.266562168539036,-0.16608013057985696,0.724169693553791,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Estonia,19,-0.605016447781408,-0.9108707284838956,-0.301053613221037,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Austria,16,-0.04945818974225219,-0.4985043244053308,0.43324899346157697,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Latvia,15,0.11293892286798174,-0.2549158124978467,0.500739252005872,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Switzerland,12,0.0810268672194248,-0.414834407132603,0.6011331228106944,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Finland,11,0.5208122884114462,-0.05143270201988904,1.1330584741835528,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Norway,6,0.2730119171952067,-0.17599899944743572,0.8293811289339605,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+South Korea,4,0.043743046711040595,-0.6172627651773877,0.7047488585994688,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Denmark,4,-0.13279933034249236,-0.8510051631102525,1.085759993040767,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Iceland,2,-0.32755305506486576,-0.6524737940636706,-0.002632316066060971,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Qatar,2,-0.6710079389064232,-0.8888903910083249,-0.4531254868045214,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+India,1,2.1725802878392346,,,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Grenada,1,-1.1776605276463517,,,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Gambia,1,0.6462138780045783,,,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+Ukraine,1,0.13780090454789778,,,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+United Kingdom of Great Britain and Northern Ireland,1,-0.5515615235862507,,,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed
+United States of America,1,-0.3049763673414815,,,participant-weighted difference from other-country ratings of the same event-position; external estimates held fixed

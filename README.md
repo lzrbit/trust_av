@@ -1,81 +1,84 @@
-# Trust and perceived risk in automated driving
+# Shared risk patterns and divergent trust in automated driving
 
-Scientific analysis and manuscript-production code for *Shared risk patterns and divergent trust in automated driving: A systematic analysis of 179K ratings across 29 countries*.
+Code and data for the manuscript *Shared risk patterns and divergent trust in automated driving: A systematic analysis of 180K ratings across 29 countries*.
 
-The repository contains the actual numeric rendering code for **all 5 main figures, every lettered main panel, 30 of the 31 supplementary figures and all 22 supplementary tables**, together with the analyses producing their inputs. Supplementary Fig. S1 is author-supplied schematic artwork (see [its provenance note](docs/figure_s1_provenance.md)). [The manuscript map](config/manuscript_map.json) links each ID to its input files, producer, command and output. Figures are redrawn from numbers; the rendering commands do not copy old PDFs.
+2,164 licensed drivers reporting 29 countries rated the perceived risk of consecutive 6-s clips of scripted motorway encounters with an automated vehicle (179,966 valid ratings) and rated their trust in the overall system, adaptive cruise control (ACC) and lane-keeping support (LKS) before and after viewing. This repository reproduces every figure and table of the manuscript.
 
-Original questionnaires, participant-level derived tables, OOF/SHAP records, model bundles and individual boxplot fliers are **not included**. Exact full reproduction needs authorized inputs. Included aggregates support runnable examples and inspection of all 189 parameter boxes, 195 paired comparisons and 12 joint-factor tests, with individual fliers removed, and the complete scenario-family trust decomposition and change-direction counts behind Supplementary Tables S21–S22 (`data/aggregate/scenario_family/`). They cannot reconstruct every manuscript panel on their own.
+## Reproduce all figures and tables
 
-No reuse license has yet been selected; see [LICENSE_STATUS.md](LICENSE_STATUS.md).
-
-## Environment
-
-The study runtime used Python 3.12. Install dependencies in a separate environment:
+**1. Set up the environment** (about 5 minutes). With conda:
 
 ```sh
-python -m venv .venv
-# Activate .venv using your platform's usual command.
+conda env create -f environment.yml
+conda activate trust_av
+```
+
+or with pip and Python 3.11:
+
+```sh
+python -m venv .venv && source .venv/bin/activate
 python -m pip install -r requirements.txt
-python tests/smoke.py --with-model
 ```
 
-For numeric-results-to-figure/table production without model fitting, `requirements-presentation.txt` is sufficient. For the included aggregate examples alone, use `requirements-preview.txt`.
+LightGBM needs an OpenMP runtime (on macOS: `brew install libomp`). Figures use the Arial font; if Arial is not installed, they are drawn with a substitute font.
 
-LightGBM needs OpenMP. On macOS an existing Homebrew `libomp` installation is normally sufficient; Linux wheels may require the distribution's OpenMP runtime. Only load model bundles you created or trust. Paper layouts require locally installed, legitimately obtained **Arial**; no fonts are bundled. Pass `--font-dir` to locate licensed TTF files. The renderer checks missing fonts and text outside the canvas instead of silently changing typography.
-
-## Quick start with included aggregates
+**2. Run one command** (about 1 minute):
 
 ```sh
-python run.py aggregate-figures
-python manuscript.py list
-python manuscript.py check
+python reproduce.py
 ```
 
-The example command writes HB-distance boxes, pre/post summaries and prediction-performance plots under `work/outputs/public_aggregate_figures/`. The HB preview explicitly omits individual outlier points. These examples are not the full typeset figures.
+This redraws all 33 figures (5 main, 28 supplementary) and regenerates all 23 Supplementary tables from the bundled analysis outputs, then compares them with the published versions: tables line by line and figures pixel by pixel. In our runs (macOS with Arial) all 23 tables and all 33 figures matched; with another version of the Arial font, figure pixels can differ slightly, which `reproduce.py` reports without failing. The summary is printed and saved to `work/reproduce/reproduction_report.json`; figures, standalone panels and tables are written to `work/reproduce/outputs/presentation/`.
 
-## Full analysis and manuscript reproduction
-
-Use one private workspace outside the checkout. Obtain permission for the exact source workbook or supply the documented derived tables. No participant data are downloaded automatically.
+**3. Optionally, re-run every analysis from the participant data:**
 
 ```sh
-# Original study workbook, read-only; optional when derived inputs are available.
-python run.py --workspace /path/to/private-workspace --questionnaire /path/to/questionnaire.xlsx build
-
-# Existing derived data can be supplied with --data-dir on subsequent commands.
-python run.py --workspace /path/to/private-workspace metadata describe risk-distribution dynamics country
-python run.py --workspace /path/to/private-workspace risk-models trust-models
-python run.py --workspace /path/to/private-workspace trust-contrasts multiplicity prepost parameters differential-trust scenario-family whatif parameter-inference
-
-# Render from the resulting saved numeric outputs, without refitting.
-python manuscript.py --workspace /path/to/private-workspace prepare
-python manuscript.py --workspace /path/to/private-workspace check --inputs
-python manuscript.py --workspace /path/to/private-workspace figures
-python manuscript.py --workspace /path/to/private-workspace tables
-python manuscript.py --workspace /path/to/private-workspace panels
-python manuscript.py --workspace /path/to/private-workspace check --inputs --outputs
+python reproduce.py --full
 ```
 
-`run.py --list` lists analysis stages; `--dry-run` prints their commands. Heavy prediction and what-if stages run only when explicitly selected. `manuscript.py figures Fig1 FigS28` rebuilds selected compound figures. `tables` regenerates the complete SI table set. `panels` exports all 38 standalone panels from verified current Arial renders, preserving the frozen physical clipping rules. `Makefile` provides equivalent `map`, `check`, `prepare`, `figures`, `tables`, `panels`, `examples` and `smoke` targets.
+This re-runs all analysis stages (data handling, descriptive statistics, risk and trust models with held-out prediction, SHAP attribution, input-change analyses, bootstrap and random-group references) from the bundled pseudonymised participant-level tables, compares every regenerated analysis output with the bundled one, and then rebuilds the figures and tables from the regenerated outputs. On an Apple M4 Pro laptop this takes about 12 minutes, most of it for the risk models. In our test, 54 of the 60 regenerated analysis outputs equalled the bundled ones (two up to the order of countries with the same sample size), and the other six, all cross-validated model-performance summaries, differed by at most 0.0025 because of differences between numerical library builds; the tables and figures drawn from them therefore differ at most in the last reported digit.
 
-See [reproduction instructions](docs/reproducing_the_manuscript.md), [readable figure/table map](docs/manuscript_map.md), [analysis-stage registry](config/analysis_stages.json), [data schema](docs/data_schema.md), [machine-readable fields](docs/derived_schema.json), [methods](docs/methods.md) and [source provenance](docs/source_provenance.json). Sample checks deliberately enforce this study's cohort and questionnaire coding; a different survey is not a drop-in input.
+## Repository layout
 
-Local outputs may contain sensitive individual records. The source questionnaire remains unchanged. Risk 0 denotes no operation and is excluded only from video-risk observations; trust/acceptance 0 remains valid. All 29 reported countries remain included. Existing LC distance and HB acceleration-channel caveats are preserved.
+| Path | Content |
+|---|---|
+| `reproduce.py` | one-command reproduction and verification |
+| `run.py`, `analysis/` | analysis stages (`python run.py --list`) |
+| `render_v10.py`, `presentation/v10/` | figure code; one module per figure group, shared style in `presentation/style_v10.py` |
+| `manuscript.py tables`, `presentation/tables*.py` | Supplementary tables |
+| `data/reproduction/` | bundled data, described in [DATA.md](data/reproduction/DATA.md) |
+| `data/*.csv`, `data/aggregate/` | event design, stimulus configurations and aggregate summaries |
+| `config/`, `docs/` | stage registry, figure map ([docs/manuscript_map_v10.md](docs/manuscript_map_v10.md)), methods and data schema |
+| `tests/` | smoke tests and release checks |
 
-## Verification and limits
+## Data
 
-Release checks actually render every mapped figure and regenerate every table from the authors' authorized saved outputs in an isolated output directory. They also compare the portable parameter analysis with saved numerical results. Synthetic checks cover participant-first aggregation, bootstrap behavior, disjoint evaluation groups and LightGBM attribution additivity. The full heavy model-training/bootstrap pipeline is not rerun just to package a release. Run manifests record source/output hashes, fonts, geometry and display definitions; final artwork still needs visual review.
+`data/reproduction/` contains (i) the analysis outputs from which every figure and table is drawn and (ii) pseudonymised participant-level tables (participants, events, clip-level ratings and event assignments) for a complete re-analysis. Participants are identified only by an arbitrary number; platform identifiers, timestamps, source-row links and birth and licence years are not included. The tables are derived from the public study dataset on 4TU.ResearchData ([doi:10.4121/242d9474-e522-4518-8917-8f284fc8a7a8](https://doi.org/10.4121/242d9474-e522-4518-8917-8f284fc8a7a8), CC BY 4.0), which also holds the full data, including the 10-Hz kinematic recordings; the original questionnaire export, the kinematic recordings and the stimulus videos are not part of this repository. See [DATA.md](data/reproduction/DATA.md) for files and fields.
 
-The 75 original bootstrap contrasts, 195 paired t-test comparisons and 12 joint-factor tests are separate families. Country coverage does not establish representativeness, SHAP is model attribution, and fixed-model input perturbations are not intervention effects.
+## Analyses and manuscript sections
 
-## Separate vector-panel export
+| Stage (`python run.py <stage>`) | Main-text content (with the related Supplementary figures and tables) |
+|---|---|
+| `metadata`, `describe`, `risk-distribution` | sample and rating distribution (Fig. 1b–c) |
+| `parameters`, `parameter-inference` | effects of the scripted design factors (Fig. 1d) |
+| `dynamics`, `country`, `country-reference` | risk profiles across clips and countries (Fig. 2) |
+| `prepost`, `trust-models`, `trust-contrasts`, `multiplicity`, `differential-trust`, `scenario-family` | trust changes and risk–trust associations (Fig. 3) |
+| `risk-models` | prediction and attribution of perceived risk (Fig. 4) |
+| `whatif` | supported changes of initial attitudes (Fig. 5) |
+
+The producer and saved inputs of every figure panel are listed in [docs/manuscript_map_v10.md](docs/manuscript_map_v10.md).
+
+## Tests
 
 ```sh
-python analysis/export_main_panels.py --input-dir /path/to/parent-pdfs --config config/main_panel_export_config.json --output-dir /path/to/panels
-python tests/test_panel_export.py
+python tests/smoke.py          # synthetic checks of aggregation, bootstrap and attribution code
+python tests/check_release.py  # guards against identifying fields or credentials in the tracked files
 ```
 
-Whitespace trimming requires Pillow and Poppler (`pdftoppm`). Temporary PNGs measure margins only; final output remains original vector content at 1:1 scale.
+## License
 
-The unified `manuscript.py panels` command verifies the current renderer version, manuscript map, five parent hashes and page sizes, then records a run-specific configuration with unchanged crop rules. It has no arbitrary hash-bypass option.
+- Code: MIT License ([LICENSE](LICENSE)).
+- Data in `data/`, including the bundled reproduction data: CC BY 4.0 ([data/LICENSE.md](data/LICENSE.md)). The participant-level tables are adapted from the public study dataset on 4TU.ResearchData (CC BY 4.0).
+- `presentation/assets/driver_view_screenshot.png` is a frame of a study stimulus rendered with IPG CarMaker and shows third-party trademarks; it is included only to reproduce Supplementary Fig. S2a and is not covered by either licence.
 
-This separate tool clips/composes panels from explicitly supplied parent PDFs and checks their hashes. It does not replace numeric rendering. Its manifest describes clipping/composition and physical dimensions; no new estimates or intervals are created. Parent PDFs are not included.
+Fonts and Python packages are not bundled and keep their own licences.

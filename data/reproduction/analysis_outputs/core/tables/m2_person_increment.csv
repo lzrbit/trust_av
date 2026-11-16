@@ -1,0 +1,9 @@
+protocol,model,n,increment_r2,contrast,person_increment_r2_ci_low,person_increment_r2_ci_high
+crossed_participant_event_5x5,Ridge,34566,0.009471567195271424,Same algorithm and outer split; identity plus all pre-task attributes versus identity only,-0.0019432839194000644,0.02024076008732591
+crossed_participant_event_5x5,LightGBM,34566,0.023769838028272816,Same algorithm and outer split; identity plus all pre-task attributes versus identity only,0.016379222227885633,0.031241444257579413
+event_group_5fold,Ridge,34566,0.04523509447302243,Same algorithm and outer split; identity plus all pre-task attributes versus identity only,0.03415456531367789,0.05642642702302882
+event_group_5fold,LightGBM,34566,0.12357860672898213,Same algorithm and outer split; identity plus all pre-task attributes versus identity only,0.1100515341958279,0.1369745894045921
+leave_country_out,Ridge,34566,0.008177334325458196,Same algorithm and outer split; identity plus all pre-task attributes versus identity only,-0.0019848335771491935,0.017414632663097986
+leave_country_out,LightGBM,34566,0.00312834410486873,Same algorithm and outer split; identity plus all pre-task attributes versus identity only,-0.006495513296856553,0.012661681862174602
+participant_5fold,Ridge,34566,0.0013939644066452983,Same algorithm and outer split; identity plus all pre-task attributes versus identity only,-0.011468759577153233,0.013438582479438563
+participant_5fold,LightGBM,34566,-0.0010705775183500466,Same algorithm and outer split; identity plus all pre-task attributes versus identity only,-0.011947331466858882,0.0105242572016199

@@ -1,0 +1,266 @@
+{
+ "figure_1_design": {
+  "shape": [
+   1641,
+   2125,
+   3
+  ],
+  "rgb_sha256": "af99d5a9d3be9af1d7233f2913e91d7c4078645a833c0acc66a662ae01365851"
+ },
+ "figure_2_dynamics": {
+  "shape": [
+   1830,
+   2125,
+   3
+  ],
+  "rgb_sha256": "d91d03c2fe12473327b5451ffb3aa402953d073dd132dba170a4c1bdab255499"
+ },
+ "figure_3_trust": {
+  "shape": [
+   1889,
+   2125,
+   3
+  ],
+  "rgb_sha256": "24cb8407ca7fce8fd7ce5c0744c916f7dc4252bb2c13bc6d2a4b1413992e66f8"
+ },
+ "figure_4_prediction": {
+  "shape": [
+   1807,
+   2125,
+   3
+  ],
+  "rgb_sha256": "079da14bb1661e67742895a202670c53619db80534951e4af97ea5a1537aee6f"
+ },
+ "figure_5_profiles": {
+  "shape": [
+   1488,
+   2125,
+   3
+  ],
+  "rgb_sha256": "338ef72ee0f248cbd9bfde7194c1b0d9bd450cb805a0666fe5d751a420efd9c3"
+ },
+ "figure_s_attribute_substitution": {
+  "shape": [
+   803,
+   2125,
+   3
+  ],
+  "rgb_sha256": "e62fa08a4cbf29749d9e45c9f88f534530a8bab3037691d84677d386bfceab3b"
+ },
+ "figure_s_country_attributions": {
+  "shape": [
+   1712,
+   2125,
+   3
+  ],
+  "rgb_sha256": "936d78337db79c2127c3862d67e5e7b9e3811500495c6b851d28b7c7dd3fe489"
+ },
+ "figure_s_country_holdout_rmse": {
+  "shape": [
+   1618,
+   2125,
+   3
+  ],
+  "rgb_sha256": "466c0f482cb41bb488b775fd3fe6cd839e2561eb753536e6050ac9582df50fe1"
+ },
+ "figure_s_coverage": {
+  "shape": [
+   744,
+   2125,
+   3
+  ],
+  "rgb_sha256": "98b8c1cb2c92490ae90a886395e199258cece83aa29f2c1759ccded3219fa27c"
+ },
+ "figure_s_demographics": {
+  "shape": [
+   720,
+   2125,
+   3
+  ],
+  "rgb_sha256": "0d9bddb9c53f67442e22e536e5a3322770d64f358c9ad23c3f5d31ed39872ebf"
+ },
+ "figure_s_dependence": {
+  "shape": [
+   1570,
+   2125,
+   3
+  ],
+  "rgb_sha256": "ac50605af2fefb0ace08e0ed73ae661912f30dd789dbaf21a6816ec5e11df979"
+ },
+ "figure_s_event_completeness": {
+  "shape": [
+   1311,
+   2125,
+   3
+  ],
+  "rgb_sha256": "040d666728e56f03fd26a0fc638d1d64121c3cab39bb74dc329ec9ea44eae184"
+ },
+ "figure_s_full_importance": {
+  "shape": [
+   1559,
+   1417,
+   3
+  ],
+  "rgb_sha256": "540ec7ff7fe824f2254059d99f59fec3353297f41cb6a7e2e5462e28a439067a"
+ },
+ "figure_s_full_pair_matrix": {
+  "shape": [
+   1783,
+   1937,
+   3
+  ],
+  "rgb_sha256": "a3b63a42c4f1ac7c934219ab8619487a5fe7addd7d412d2a731c22cf8f0f7f69"
+ },
+ "figure_s_lc_distance_sensitivity": {
+  "shape": [
+   803,
+   2125,
+   3
+  ],
+  "rgb_sha256": "461553d9c61f9c1abdb084095d0c41307e6b40cc5c67849964e31b3f45d3e52e"
+ },
+ "figure_s_nonoperation": {
+  "shape": [
+   1523,
+   1417,
+   3
+  ],
+  "rgb_sha256": "0e3f0e7a4747011f455d4063e124fcf246923157f53a23f673eeb36d691c4ac0"
+ },
+ "figure_s_pair_maps": {
+  "shape": [
+   944,
+   2125,
+   3
+  ],
+  "rgb_sha256": "827d33788b5692439a8f7910d0510d3dea0767c545e95ded47f73115621b51dd"
+ },
+ "figure_s_parameter_boxes_hb": {
+  "shape": [
+   1062,
+   2125,
+   3
+  ],
+  "rgb_sha256": "fdbc208cf62872842e77fdb55faca4e86d6fcc6add9eb253a9a9e719e926c7cf"
+ },
+ "figure_s_parameter_boxes_lc": {
+  "shape": [
+   1062,
+   2125,
+   3
+  ],
+  "rgb_sha256": "0f0e22f56b78e77c20c20f3e39839e0e18b8887a8dcf18a830eca58361cc6d0e"
+ },
+ "figure_s_parameter_boxes_mb": {
+  "shape": [
+   1062,
+   2125,
+   3
+  ],
+  "rgb_sha256": "fc837932f4ec07a7168cabcb86a2a8f3639040b10e6ef333998d07c1045af727"
+ },
+ "figure_s_parameter_boxes_svm": {
+  "shape": [
+   1062,
+   2125,
+   3
+  ],
+  "rgb_sha256": "340916fa51087feca63b349f41f68b8cb6b402963ff6c56a1ec7c361c0a2ca7d"
+ },
+ "figure_s_parameter_profiles": {
+  "shape": [
+   2196,
+   2125,
+   3
+  ],
+  "rgb_sha256": "f5d2081eefc73bbbd09e211d677d07b08a5a7ca5a5796bff6ef998a12813dbb0"
+ },
+ "figure_s_parameters_adjusted_hb": {
+  "shape": [
+   874,
+   2125,
+   3
+  ],
+  "rgb_sha256": "814690e1dda9270f3fdd2c458bb8d7a8558bb384de6eecae1596f1c057a3811a"
+ },
+ "figure_s_parameters_adjusted_lc": {
+  "shape": [
+   874,
+   2125,
+   3
+  ],
+  "rgb_sha256": "80244681c5e9e067b853439a39c860eb13db05e5049f578d113a0afa12985e9e"
+ },
+ "figure_s_parameters_adjusted_mb": {
+  "shape": [
+   874,
+   2125,
+   3
+  ],
+  "rgb_sha256": "3c724aa6856414488d72404077a351024351de84f7b85258381eb316c5cf4daa"
+ },
+ "figure_s_parameters_adjusted_svm": {
+  "shape": [
+   874,
+   2125,
+   3
+  ],
+  "rgb_sha256": "2abb6c7f0a605c16a8e73ea98fa2c2b7e3eb723271c69134332d0814fc4268b9"
+ },
+ "figure_s_rating_procedure": {
+  "shape": [
+   732,
+   2125,
+   3
+  ],
+  "rgb_sha256": "87a97e2c806629975702e0644112b206a32b29a318285bab9d513fbd9aa108c6"
+ },
+ "figure_s_robustness": {
+  "shape": [
+   1535,
+   2125,
+   3
+  ],
+  "rgb_sha256": "2a4c21014db1ee184bfc8e0bcc47541d89eb5177c2af0596249b6f142deb1a23"
+ },
+ "figure_s_scenarios": {
+  "shape": [
+   1015,
+   2125,
+   3
+  ],
+  "rgb_sha256": "1af7e77b6f6f641aae1a3845cfbd6bb1a89cfb1ee533c85aad08607204b87f15"
+ },
+ "figure_s_spearman": {
+  "shape": [
+   1110,
+   1358,
+   3
+  ],
+  "rgb_sha256": "bb1743155fccb9dd8622cad9263fa4a58f95269a8144247cfb09ff7a1409818f"
+ },
+ "figure_s_whatif_dose": {
+  "shape": [
+   897,
+   2125,
+   3
+  ],
+  "rgb_sha256": "a8c65a3d95c323d684deba75d0ec1ba44a5046d0e0e27ddb9e786bf06dbaf093"
+ },
+ "figure_s_whatif_sensitivity": {
+  "shape": [
+   1452,
+   2125,
+   3
+  ],
+  "rgb_sha256": "9c0ead4375f78fb08f921bc3d732a7e6e04a2af4577297e6c3b970e421f97fb0"
+ },
+ "figure_s_whatif_support": {
+  "shape": [
+   956,
+   2125,
+   3
+  ],
+  "rgb_sha256": "7983a5dba792fc8e853f0c7e476183d76b46e3325db1fe882a17eaff6ce833aa"
+ }
+}

@@ -1,0 +1,46 @@
+% Generated from saved CSV estimates by presentation/tables_extra.py.
+\begin{table}[!htbp]
+\centering\small
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{Scenario-family decomposition of the risk--trust associations. Risk summaries are computed separately within the lateral scenario (LC) and the three longitudinal scenarios (SVM, HB and MB), using the same cross-fitted high-point positions as the pooled summaries ($n=2,145$ complete cases).}
+\label{tab:s22_scenario_family_trust}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{a}, Within-person change contrast $D=(\mathrm{LKS}_{\rm post}-\mathrm{LKS}_{\rm pre})-(\mathrm{ACC}_{\rm post}-\mathrm{ACC}_{\rm pre})$} \\
+Risk predictor (per SD) & Coefficient & HC1 95\% CI & $p$ & BH $q$ \\
+\midrule
+Mean risk, LC & -0.042 & $[-0.166,\ 0.081]$ & 0.503 & 0.503 \\
+Mean risk, SVM/HB/MB & 0.090 & $[-0.016,\ 0.197]$ & 0.098 & 0.195 \\
+Excursion, LC & -0.111 & $[-0.214,\ -0.008]$ & 0.034 & 0.102 \\
+Excursion, SVM/HB/MB & -0.076 & $[-0.248,\ 0.096]$ & 0.385 & 0.462 \\
+Late change, LC & -0.065 & $[-0.176,\ 0.046]$ & 0.250 & 0.375 \\
+Late change, SVM/HB/MB & -0.306 & $[-0.473,\ -0.138]$ & $3.58\times 10^{-4}$ & 0.002 \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{b}, Equality of the LC and SVM/HB/MB coefficients in the same model} \\
+Contrast & Difference & HC1 95\% CI & $p$ & BH $q$ \\
+\midrule
+Mean risk: LC minus SVM/HB/MB & -0.133 & $[-0.342,\ 0.077]$ & 0.216 & 0.324 \\
+Excursion: LC minus SVM/HB/MB & -0.035 & $[-0.256,\ 0.186]$ & 0.754 & 0.754 \\
+Late change: LC minus SVM/HB/MB & 0.241 & $[0.016,\ 0.465]$ & 0.036 & 0.107 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{c}, Post-task ACC and LKS trust, each adjusted for its own initial rating} \\
+Risk predictor (per SD) & ACC coefficient [95\% CI] & LKS coefficient [95\% CI] & LKS minus ACC [95\% CI] & BH $q$ \\
+\midrule
+Mean risk, LC & -0.031 $[-0.146,\ 0.085]$ & -0.056 $[-0.168,\ 0.056]$ & -0.025 $[-0.148,\ 0.097]$ & 0.687 \\
+Mean risk, SVM/HB/MB & -0.318 $[-0.424,\ -0.212]$ & -0.233 $[-0.331,\ -0.135]$ & 0.085 $[-0.024,\ 0.194]$ & 0.249 \\
+Excursion, LC & 0.019 $[-0.079,\ 0.118]$ & -0.083 $[-0.174,\ 0.007]$ & -0.103 $[-0.209,\ 0.004]$ & 0.179 \\
+Excursion, SVM/HB/MB & 0.011 $[-0.153,\ 0.175]$ & -0.078 $[-0.228,\ 0.072]$ & -0.089 $[-0.263,\ 0.086]$ & 0.382 \\
+Late change, LC & -0.051 $[-0.155,\ 0.052]$ & -0.131 $[-0.227,\ -0.036]$ & -0.080 $[-0.195,\ 0.035]$ & 0.261 \\
+Late change, SVM/HB/MB & 0.198 $[0.035,\ 0.362]$ & -0.141 $[-0.289,\ 0.007]$ & -0.339 $[-0.509,\ -0.169]$ & $5.79\times 10^{-4}$ \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\linewidth}\small\raggedright
+Panel \textbf{a} refits the Supplementary Table~\ref{tab:s15_within_person_trust_contrast} model with the three pooled risk summaries replaced by their scenario-family components; it retains response fraction, all six initial attitude items, age and experience per ten years, gender and country. Each family feature is standardised over all available participants before complete-case selection. Benjamini--Hochberg adjustment covers the six family coefficients in \textbf{a}, the three equality tests in \textbf{b}, and the six between-outcome contrasts in \textbf{c}, as separate families. Panel \textbf{c} fits one ordinary least-squares model per outcome on the same participants, with HC1 covariance; the between-outcome contrast uses the joint HC1 covariance of the two models. The pooled model refitted on these 2,145 participants gives a late-change coefficient of $-0.314$ ($-0.452$ to $-0.176$). Family features are correlated with each other and with the pooled summaries, so coefficients are conditional associations within one specification. The analysis asks whether the pooled late-change association depends on the scenario family.
+\end{minipage}
+\end{table}

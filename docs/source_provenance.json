@@ -1,5 +1,5 @@
 {
-  "scope": "Portable scientific code and stimulus/aggregate exports. No participant data or historical audit files are distributed. Source paths are relative provenance labels, not runtime dependencies. New orchestration, validation and path-adaptation modules were written for this release.",
+  "scope": "Portable scientific code, stimulus/aggregate exports and the pseudonymised reproduction data in data/reproduction (see data/reproduction/DATA.md). Historical audit files are not distributed. Source paths are relative provenance labels, not runtime dependencies. New orchestration, validation and path-adaptation modules were written for this release.",
   "files": [
     {
       "published_file": "analysis/describe_round2.py",
@@ -225,8 +225,8 @@
           "sha256": "81ad694c2504be734b4891249fe8362baab5c2da50e06a65e6a25fe6ecb90a3e"
         }
       ],
-      "published_sha256": "7495abaed04c20b905dcd3e769c36957924406913eb28d218a28580c1debe8cc",
-      "changes": "Portable input/output paths and current manuscript labels. Table values/rendering statistics retained; historical run-only copy guards omitted."
+      "published_sha256": "987f97f09cd1c3a72af3c32919c717453eac45e6b4a0c290594741825d876f49",
+      "changes": "Portable input/output paths and current manuscript labels. Table values/rendering statistics retained; historical run-only copy guards omitted; version 10: LC/SVM parameter identifiers, level labels and an Event column, without provenance notes."
     },
     {
       "published_file": "presentation/parameter_boxes.py",
@@ -324,8 +324,8 @@
           "sha256": "cf5ee21124bc499a75fc9e0db6e40332b88a3657f66ee7f852b94c4e15640f31"
         }
       ],
-      "published_sha256": "e8d6cc1f498a896f552943a5882dc4ef473f4381f3a8d31a0c5cd758ae5d5657",
-      "changes": "Provenance note for the author-supplied Supplementary Fig. S1 schematic; the artwork itself is not distributed here."
+      "published_sha256": "2d430693d7e79492a56b186866ef07c8ad2ac934b94f778951a87d3b26647724",
+      "changes": "Provenance note for Supplementary Figs S1 and S2: from version 10 vector drawings by presentation/v10/schematic.py with one embedded stimulus frame; version 9 used the author-supplied artwork listed as source, which is not distributed."
     },
     {
       "published_file": "data/aggregate/scenario_family/scenario_family_direction_classification.csv",

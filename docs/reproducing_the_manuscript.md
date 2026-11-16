@@ -2,7 +2,7 @@
 
 `config/manuscript_map.json` is the figure/panel/table registry. It identifies every main panel, every supplementary figure and every supplementary table by manuscript ID, producer, input and output. `config/analysis_stages.json` identifies the analysis commands that create the required numeric files. Paths are relative to one of three explicit roots: the repository, the private workspace, or the authorized derived-data directory.
 
-The current target is **5 main figures (37 lettered panels plus the Fig. 1a inset), 31 supplementary figures (30 rendered here; Fig. S1 is author-supplied artwork) and 22 supplementary tables**. Tables S21–S22 come from the `scenario-family` stage (SI Section S11). The workflow has two explanatory parts. The new four scenario figures contain three parameter panels each. The first 27 SI figures and first 15 SI tables retain their previous numbering.
+The current target is manuscript **version 10: 5 main figures, 28 supplementary figures and 23 supplementary tables**. Version-10 figures are rendered by `render_v10.py` (registry in that file; panel letters and producers in `docs/manuscript_map_v10.md`), and every lettered panel is exported as a standalone vector PDF under `outputs/presentation/panels/<FigID>/`. Tables come from `manuscript.py tables`, which also writes Table S23 from the `country-reference` stage (random-group reference for the country shape correlations; frozen specification `config/country_reference.json`) and applies the version-10 caption wording (`presentation/tables_v10.py`). Tables S21–S22 come from the `scenario-family` stage (SI Section S11). `config/manuscript_map.json` retains the version-9 figure registry used by `manuscript.py figures`.
 
 ## Two reproduction modes
 
@@ -39,6 +39,10 @@ python manuscript.py check
 python run.py --workspace /path/to/private-workspace metadata describe risk-distribution dynamics country
 python run.py --workspace /path/to/private-workspace risk-models trust-models
 python run.py --workspace /path/to/private-workspace trust-contrasts multiplicity prepost parameters differential-trust scenario-family whatif parameter-inference
+python run.py --workspace /path/to/private-workspace country-reference
+
+# Manuscript version 10 figures (all, or selected IDs) and their standalone panels.
+python render_v10.py --workspace /path/to/private-workspace
 
 # Rebuild only descriptive SD summaries used in the artwork. Reuses saved CIs.
 python manuscript.py --workspace /path/to/private-workspace prepare

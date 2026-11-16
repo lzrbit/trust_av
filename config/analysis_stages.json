@@ -523,6 +523,43 @@
    "output_directory": "outputs/parameter_inference",
    "heavy": false,
    "arguments": []
+  },
+  {
+   "id": "country-reference",
+   "script": "analysis/country_reference.py",
+   "command": [
+    "python",
+    "run.py",
+    "country-reference"
+   ],
+   "inputs": [
+    {
+     "base": "data",
+     "path": "participants.parquet",
+     "access": "authorized_individual_data"
+    },
+    {
+     "base": "data",
+     "path": "windows.parquet",
+     "access": "authorized_individual_data"
+    },
+    {
+     "base": "workspace",
+     "path": "outputs/core/tables/a2_country_shape_similarity.csv",
+     "access": "derived_summary"
+    },
+    {
+     "base": "repository",
+     "path": "config/country_reference.json",
+     "access": "frozen_specification"
+    }
+   ],
+   "requires_stages": [
+    "dynamics"
+   ],
+   "output_directory": "outputs/country_reference",
+   "heavy": false,
+   "arguments": []
   }
  ]
 }

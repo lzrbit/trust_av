@@ -1,0 +1,30 @@
+country,n_participants,shape_r,ci_low,ci_high,bootstrap_attempted,bootstrap_valid,interval
+Portugal,583,0.9968712200778336,0.9941807134479206,0.9976984459182093,1000,1000,within-country participant bootstrap; external template fixed
+Poland,439,0.9778939726805349,0.969312756367934,0.9836898575441309,1000,1000,within-country participant bootstrap; external template fixed
+Italy,353,0.9870460851088012,0.9768364970609574,0.9924572101258403,1000,1000,within-country participant bootstrap; external template fixed
+Spain,154,0.992935066228114,0.9807583868428222,0.996503044027401,1000,1000,within-country participant bootstrap; external template fixed
+Greece,129,0.9975617009655238,0.9890545187004793,0.9976942741546869,1000,1000,within-country participant bootstrap; external template fixed
+Germany,114,0.9848532325292292,0.9617029633283795,0.9936267613580989,1000,1000,within-country participant bootstrap; external template fixed
+Netherlands,80,0.9843746040284772,0.9606528466940076,0.9917802944298331,1000,1000,within-country participant bootstrap; external template fixed
+Hungary,65,0.9785328319229534,0.9564205808162398,0.9880886780367023,1000,1000,within-country participant bootstrap; external template fixed
+France,50,0.9919450875428941,0.9728768960869424,0.9938587761486967,1000,1000,within-country participant bootstrap; external template fixed
+Czech Republic,28,0.9861178847435623,0.9418458487160157,0.9915320569244427,1000,1000,within-country participant bootstrap; external template fixed
+Slovenia,25,0.9889938007252603,0.9552533596410909,0.9924418183558272,1000,1000,within-country participant bootstrap; external template fixed
+Sweden,24,0.9801582102272347,0.9019154007207476,0.9895448422112446,1000,1000,within-country participant bootstrap; external template fixed
+Belgium,23,0.981303352060887,0.9285002399088048,0.9845750799066726,1000,1000,within-country participant bootstrap; external template fixed
+Estonia,19,0.9482563549213144,0.8567700764813955,0.9691743081887141,1000,1000,within-country participant bootstrap; external template fixed
+Austria,16,0.9893002423390747,0.920020780091366,0.9901408016585962,1000,1000,within-country participant bootstrap; external template fixed
+Latvia,15,0.9874587973392444,0.9151619343926036,0.9875891290659965,1000,1000,within-country participant bootstrap; external template fixed
+Switzerland,12,0.9605359165026762,0.8634897989493108,0.9770332371677746,1000,1000,within-country participant bootstrap; external template fixed
+Finland,11,0.9922793093502955,0.9149547036272705,0.9883881526474425,1000,1000,within-country participant bootstrap; external template fixed
+Norway,6,0.9417143038318747,0.7433726995416196,0.9570945714005645,1000,1000,within-country participant bootstrap; external template fixed
+Denmark,4,0.9098125334539369,0.5734291724414126,0.9381884700831578,1000,994,within-country participant bootstrap; external template fixed
+South Korea,4,0.9593338578779478,0.7902857523322566,0.9671429434764841,1000,1000,within-country participant bootstrap; external template fixed
+Iceland,2,0.8565219528011637,0.6701335127265816,0.8565219528011636,1000,1000,within-country participant bootstrap; external template fixed
+Qatar,2,0.9266597789981605,0.7700537355264507,0.9266597789981603,1000,1000,within-country participant bootstrap; external template fixed
+India,1,0.7943437154480595,,,0,0,not estimable from one participant
+United Kingdom of Great Britain and Northern Ireland,1,0.7728881800376632,,,0,0,not estimable from one participant
+United States of America,1,0.45663284106232305,,,0,0,not estimable from one participant
+Gambia,1,0.7878644879426253,,,0,0,not estimable from one participant
+Grenada,1,0.7037885293610178,,,0,0,not estimable from one participant
+Ukraine,1,0.8074779687130804,,,0,0,not estimable from one participant

@@ -1,0 +1,175 @@
+country,model,n,n_participants,rmse,mae,r2,within_participant_rho,precision_note
+Austria,Training event/block mean,256,16,1.3222195784115758,1.0358474819089305,0.2897074281212295,0.7085458398129052,No country-specific confidence interval; small-country point estimates are unstable
+Austria,Training mean,256,16,1.5689080112033442,1.2335810972869912,-5.7720588989340627e-05,,No country-specific confidence interval; small-country point estimates are unstable
+Austria,Ridge,256,16,1.323019281463884,1.0479754056428068,0.2888479719120908,0.7071752506049576,No country-specific confidence interval; small-country point estimates are unstable
+Austria,LightGBM,256,16,1.3397500481454496,1.0446305254857895,0.2707479335810383,0.6832190225862513,No country-specific confidence interval; small-country point estimates are unstable
+Belgium,Training event/block mean,368,23,1.5239226733159748,1.1836355596989065,0.21895908223104155,0.6085011698163022,No country-specific confidence interval; small-country point estimates are unstable
+Belgium,Training mean,368,23,1.7381438927638637,1.3926346972574888,-0.016060057141276785,,No country-specific confidence interval; small-country point estimates are unstable
+Belgium,Ridge,368,23,1.4938723929089932,1.1530559794733708,0.24945812425647473,0.6108184468630663,No country-specific confidence interval; small-country point estimates are unstable
+Belgium,LightGBM,368,23,1.488887938491454,1.1806810643957422,0.2544582843854195,0.6029702878710593,No country-specific confidence interval; small-country point estimates are unstable
+Czech Republic,Training event/block mean,448,28,1.148023152271738,0.9250744460408408,0.21008547012213274,0.6409267861456132,No country-specific confidence interval; small-country point estimates are unstable
+Czech Republic,Training mean,448,28,1.3350901744320158,1.0995551743214722,-0.06831667863939139,,No country-specific confidence interval; small-country point estimates are unstable
+Czech Republic,Ridge,448,28,1.126672201918623,0.9110006606847189,0.2391939322053298,0.6396139084306351,No country-specific confidence interval; small-country point estimates are unstable
+Czech Republic,LightGBM,448,28,1.143520172856558,0.9210691559503804,0.21627000215814085,0.6236225029358328,No country-specific confidence interval; small-country point estimates are unstable
+Denmark,Training event/block mean,63,4,1.3304548038326576,1.100138376287569,0.23465291115083797,0.7463504713517569,No country-specific confidence interval; small-country point estimates are unstable
+Denmark,Training mean,63,4,1.52083412383479,1.2467221391836647,-5.0381079343964075e-05,,No country-specific confidence interval; small-country point estimates are unstable
+Denmark,Ridge,63,4,1.321730124404843,1.0835992428294186,0.24465778147538675,0.7481965081039086,No country-specific confidence interval; small-country point estimates are unstable
+Denmark,LightGBM,63,4,1.4793104658397256,1.1843552935058583,0.05381329302102844,0.6658123622749934,No country-specific confidence interval; small-country point estimates are unstable
+Estonia,Training event/block mean,304,19,1.1548164082576473,0.9743117720238126,0.10983434117069457,0.5702617686622782,No country-specific confidence interval; small-country point estimates are unstable
+Estonia,Training mean,304,19,1.358370728234352,1.1810720657994587,-0.2316337256603811,,No country-specific confidence interval; small-country point estimates are unstable
+Estonia,Ridge,304,19,1.1981659074562496,1.0111995623512136,0.04174992906889563,0.5698400422073719,No country-specific confidence interval; small-country point estimates are unstable
+Estonia,LightGBM,304,19,1.2800078714439238,1.0898064088297041,-0.0936295205651172,0.5022234410723299,No country-specific confidence interval; small-country point estimates are unstable
+Finland,Training event/block mean,176,11,1.3801542812612408,1.0732271037027616,0.2101003528909774,0.6611284334928125,No country-specific confidence interval; small-country point estimates are unstable
+Finland,Training mean,176,11,1.6275777742973379,1.2884652206860698,-0.09850021729589487,,No country-specific confidence interval; small-country point estimates are unstable
+Finland,Ridge,176,11,1.3940722790642637,1.0847260681673574,0.19408873066798693,0.6546507787809958,No country-specific confidence interval; small-country point estimates are unstable
+Finland,LightGBM,176,11,1.4294206432593073,1.1332313766149715,0.15270089936606102,0.638459749204986,No country-specific confidence interval; small-country point estimates are unstable
+France,Training event/block mean,796,50,1.6131654286659012,1.2140992800105883,0.20894658360265794,0.6440111406898299,No country-specific confidence interval; small-country point estimates are unstable
+France,Training mean,796,50,1.9037299033420616,1.471561910827457,-0.10168810829482533,,No country-specific confidence interval; small-country point estimates are unstable
+France,Ridge,796,50,1.6236825178073153,1.240003707410877,0.19859835887198063,0.6466787679665597,No country-specific confidence interval; small-country point estimates are unstable
+France,LightGBM,796,50,1.6221731276428561,1.2446209354297382,0.20008764695768788,0.6344967852217074,No country-specific confidence interval; small-country point estimates are unstable
+Gambia,Training event/block mean,16,1,1.263512090520048,1.0144054643865612,0.420016383207897,0.8729775519730785,No country-specific confidence interval; small-country point estimates are unstable
+Gambia,Training mean,16,1,1.6872955805203045,1.44375,-0.03428269839654141,,No country-specific confidence interval; small-country point estimates are unstable
+Gambia,Ridge,16,1,1.25967451962088,1.0185782564009043,0.42353411485033143,0.8655919550866734,No country-specific confidence interval; small-country point estimates are unstable
+Gambia,LightGBM,16,1,1.3302380425595421,1.055880288999634,0.3571411169512144,0.8091751390747427,No country-specific confidence interval; small-country point estimates are unstable
+Germany,Training event/block mean,1824,114,1.408211886579628,1.0908176756600885,0.2632320178707409,0.6460647162485446,No country-specific confidence interval; small-country point estimates are unstable
+Germany,Training mean,1824,114,1.6601051227226287,1.339407034743722,-0.023919731393535537,,No country-specific confidence interval; small-country point estimates are unstable
+Germany,Ridge,1824,114,1.4084815711964485,1.1025691381080325,0.2629497961131564,0.646656831270961,No country-specific confidence interval; small-country point estimates are unstable
+Germany,LightGBM,1824,114,1.424810910806284,1.1215875496493708,0.24576063178988705,0.6380580501384513,No country-specific confidence interval; small-country point estimates are unstable
+Greece,Training event/block mean,2061,129,1.513251991369248,1.1495136108070847,0.18359079582050486,0.6154683387026905,No country-specific confidence interval; small-country point estimates are unstable
+Greece,Training mean,2061,129,1.6751922241608388,1.3387022929800696,-0.0004944434751941174,,No country-specific confidence interval; small-country point estimates are unstable
+Greece,Ridge,2061,129,1.5099381872711006,1.1578201686309704,0.18716251810015982,0.6148324168338805,No country-specific confidence interval; small-country point estimates are unstable
+Greece,LightGBM,2061,129,1.497137263316544,1.1644696595525423,0.20088621212865743,0.5840109898553463,No country-specific confidence interval; small-country point estimates are unstable
+Grenada,Training event/block mean,16,1,1.5764005429804229,1.458979723526448,-1.251247055986298,0.27806449632389085,No country-specific confidence interval; small-country point estimates are unstable
+Grenada,Training mean,16,1,1.4925411794617842,1.375810299083454,-1.0180998530178305,,No country-specific confidence interval; small-country point estimates are unstable
+Grenada,Ridge,16,1,1.6236677575211846,1.5071850263661983,-1.3882750386782217,0.24218520647564684,No country-specific confidence interval; small-country point estimates are unstable
+Grenada,LightGBM,16,1,1.919041335527787,1.784100268252151,-2.3362506016890396,0.17794076578812684,No country-specific confidence interval; small-country point estimates are unstable
+Hungary,Training event/block mean,1038,65,1.321697809196853,1.0734673115367173,0.1912076939801297,0.6206567164196087,No country-specific confidence interval; small-country point estimates are unstable
+Hungary,Training mean,1038,65,1.5002409017498899,1.2604202545764718,-0.04206467565642713,,No country-specific confidence interval; small-country point estimates are unstable
+Hungary,Ridge,1038,65,1.328498275730736,1.0663963208385414,0.18286340402909596,0.6194621128785197,No country-specific confidence interval; small-country point estimates are unstable
+Hungary,LightGBM,1038,65,1.3102539282053596,1.06252912224724,0.2051528675783909,0.6097228514845939,No country-specific confidence interval; small-country point estimates are unstable
+Iceland,Training event/block mean,32,2,0.829349851440434,0.6615865884573425,0.49765428198798034,0.7185469875687716,No country-specific confidence interval; small-country point estimates are unstable
+Iceland,Training mean,32,2,1.2858215926361594,1.1625884394123664,-0.2075040369476313,,No country-specific confidence interval; small-country point estimates are unstable
+Iceland,Ridge,32,2,0.8520830781449008,0.6736927392020706,0.4697373432397933,0.7141057343189913,No country-specific confidence interval; small-country point estimates are unstable
+Iceland,LightGBM,32,2,0.90880677119986,0.7527545469287682,0.3967875860751142,0.7265062922772008,No country-specific confidence interval; small-country point estimates are unstable
+India,Training event/block mean,16,1,2.733276143207177,2.242701971772,-0.20830444225370015,0.9315675811185744,No country-specific confidence interval; small-country point estimates are unstable
+India,Training mean,16,1,3.3532499496169605,2.8619184756391705,-0.8186168228574635,,No country-specific confidence interval; small-country point estimates are unstable
+India,Ridge,16,1,2.6736606544628256,2.209776064373489,-0.15617059771734887,0.9315675811185744,No country-specific confidence interval; small-country point estimates are unstable
+India,LightGBM,16,1,2.790262817334217,2.285539982438766,-0.2592140890111032,0.924097524313095,No country-specific confidence interval; small-country point estimates are unstable
+Italy,Training event/block mean,5635,353,1.4393864526794877,1.1215468800971589,0.1953949015381834,0.5873738499099747,No country-specific confidence interval; small-country point estimates are unstable
+Italy,Training mean,5635,353,1.6046712868248538,1.2969115865241732,-2.804062750882963e-07,,No country-specific confidence interval; small-country point estimates are unstable
+Italy,Ridge,5635,353,1.4286595837239486,1.1086676876146606,0.20734267698775177,0.5870685360836011,No country-specific confidence interval; small-country point estimates are unstable
+Italy,LightGBM,5635,353,1.4306245727875004,1.1197256957839115,0.20516072387520812,0.5697016654046227,No country-specific confidence interval; small-country point estimates are unstable
+Latvia,Training event/block mean,240,15,1.1679928610279646,0.9354513876578555,0.3018223535301475,0.5754964194160397,No country-specific confidence interval; small-country point estimates are unstable
+Latvia,Training mean,240,15,1.404635362787817,1.125774752859834,-0.00974743618863716,,No country-specific confidence interval; small-country point estimates are unstable
+Latvia,Ridge,240,15,1.260825348761677,1.0320713517410713,0.18642906175038398,0.5751035670389314,No country-specific confidence interval; small-country point estimates are unstable
+Latvia,LightGBM,240,15,1.2992521323930926,1.0256257073516233,0.13608216489975355,0.5677504299820517,No country-specific confidence interval; small-country point estimates are unstable
+Netherlands,Training event/block mean,1280,80,1.2029416635418981,0.9508905280557368,0.3374158219166494,0.6853400813164876,No country-specific confidence interval; small-country point estimates are unstable
+Netherlands,Training mean,1280,80,1.485174981075656,1.1954001338150173,-0.009966983558789444,,No country-specific confidence interval; small-country point estimates are unstable
+Netherlands,Ridge,1280,80,1.2353788933576242,0.9645235753764456,0.3012009890401457,0.6850208945945464,No country-specific confidence interval; small-country point estimates are unstable
+Netherlands,LightGBM,1280,80,1.2564599481522116,0.9948978747002799,0.27714826793042435,0.6757727692217793,No country-specific confidence interval; small-country point estimates are unstable
+Norway,Training event/block mean,94,6,1.1502497206163547,0.9151162347667221,0.3714579292289999,0.6501337648648451,No country-specific confidence interval; small-country point estimates are unstable
+Norway,Training mean,94,6,1.4893016468810558,1.2171671036540708,-0.053696211608811995,,No country-specific confidence interval; small-country point estimates are unstable
+Norway,Ridge,94,6,1.2117454298276078,1.0139625697013062,0.3024539882274331,0.661185438338805,No country-specific confidence interval; small-country point estimates are unstable
+Norway,LightGBM,94,6,1.1627269271212917,0.96226027619108,0.3577478902304295,0.6878647552284359,No country-specific confidence interval; small-country point estimates are unstable
+Poland,Training event/block mean,7019,439,1.2928040723088556,1.0316825488953336,0.11241613248857951,0.5933733503459456,No country-specific confidence interval; small-country point estimates are unstable
+Poland,Training mean,7019,439,1.4240528849402967,1.188177084866318,-0.07695166747052107,,No country-specific confidence interval; small-country point estimates are unstable
+Poland,Ridge,7019,439,1.2586966516400273,0.9950557819174937,0.1586317276972955,0.5923058097280334,No country-specific confidence interval; small-country point estimates are unstable
+Poland,LightGBM,7019,439,1.263180534416737,1.017896921025311,0.15262660120037752,0.5718111745117546,No country-specific confidence interval; small-country point estimates are unstable
+Portugal,Training event/block mean,9305,583,1.4348126640548349,1.1226910859215302,0.2345125713568269,0.6253377231126326,No country-specific confidence interval; small-country point estimates are unstable
+Portugal,Training mean,9305,583,1.645405702608451,1.3281532885516334,-0.006685137090599591,,No country-specific confidence interval; small-country point estimates are unstable
+Portugal,Ridge,9305,583,1.422130527021094,1.1140914308972771,0.24798487016383297,0.6261881682165796,No country-specific confidence interval; small-country point estimates are unstable
+Portugal,LightGBM,9305,583,1.4367936586330115,1.133771087215454,0.23239734987638472,0.6072912029415987,No country-specific confidence interval; small-country point estimates are unstable
+Qatar,Training event/block mean,32,2,0.9498610396433189,0.802038017938316,-0.016768028698287862,0.6502055699610508,No country-specific confidence interval; small-country point estimates are unstable
+Qatar,Training mean,32,2,1.046506957907876,0.9095175527499468,-0.23420122429572054,,No country-specific confidence interval; small-country point estimates are unstable
+Qatar,Ridge,32,2,1.0311422597962208,0.8752856768507493,-0.19822645736859013,0.6502055699610508,No country-specific confidence interval; small-country point estimates are unstable
+Qatar,LightGBM,32,2,1.19363063227514,0.9317525384848047,-0.6056158392385258,0.5808592157829429,No country-specific confidence interval; small-country point estimates are unstable
+Slovenia,Training event/block mean,400,25,1.2341221729123244,0.9310561111389514,0.36830135598801506,0.7120144251852025,No country-specific confidence interval; small-country point estimates are unstable
+Slovenia,Training mean,400,25,1.5529209906174462,1.229022224823899,-0.0002126776863304869,,No country-specific confidence interval; small-country point estimates are unstable
+Slovenia,Ridge,400,25,1.243842357349462,0.9246134407896756,0.35831140803701944,0.7072300692741795,No country-specific confidence interval; small-country point estimates are unstable
+Slovenia,LightGBM,400,25,1.2761810240379612,0.981521480560942,0.32451112672981475,0.686290812262385,No country-specific confidence interval; small-country point estimates are unstable
+South Korea,Training event/block mean,64,4,1.2266143261755764,1.020168122097307,0.23096432671866196,0.5445629196516975,No country-specific confidence interval; small-country point estimates are unstable
+South Korea,Training mean,64,4,1.404352758389904,1.1725917760806137,-0.008051786778140446,,No country-specific confidence interval; small-country point estimates are unstable
+South Korea,Ridge,64,4,1.3140521876398734,1.0896075372352576,0.11741681767820855,0.5423537861807755,No country-specific confidence interval; small-country point estimates are unstable
+South Korea,LightGBM,64,4,1.2943178161122473,1.0784051384536164,0.1437269430659498,0.5062093324013252,No country-specific confidence interval; small-country point estimates are unstable
+Spain,Training event/block mean,2460,154,1.4623192434523014,1.129484235396437,0.2116088066515921,0.5971458402538576,No country-specific confidence interval; small-country point estimates are unstable
+Spain,Training mean,2460,154,1.6550358389947797,1.3140548702409718,-0.009885599456852745,,No country-specific confidence interval; small-country point estimates are unstable
+Spain,Ridge,2460,154,1.4903661523743474,1.1687428091869048,0.18107650430787992,0.5959153496089898,No country-specific confidence interval; small-country point estimates are unstable
+Spain,LightGBM,2460,154,1.5000749921229133,1.1735566600968708,0.17037216255239196,0.568771358814808,No country-specific confidence interval; small-country point estimates are unstable
+Sweden,Training event/block mean,384,24,1.5487031675346952,1.133759567620353,0.20338391596141014,0.5776060836510174,No country-specific confidence interval; small-country point estimates are unstable
+Sweden,Training mean,384,24,1.7461164798524835,1.337407602441831,-0.012649423990492403,,No country-specific confidence interval; small-country point estimates are unstable
+Sweden,Ridge,384,24,1.522211860811699,1.1501979678326297,0.2304038247325897,0.5820609303993906,No country-specific confidence interval; small-country point estimates are unstable
+Sweden,LightGBM,384,24,1.5073027198802238,1.1287998313000742,0.24540545178901418,0.5767658207066445,No country-specific confidence interval; small-country point estimates are unstable
+Switzerland,Training event/block mean,191,12,1.2800910413850457,1.042936737324673,0.2956142038437364,0.6650596032523599,No country-specific confidence interval; small-country point estimates are unstable
+Switzerland,Training mean,191,12,1.532926870058602,1.2015919784229732,-0.01011715572503391,,No country-specific confidence interval; small-country point estimates are unstable
+Switzerland,Ridge,191,12,1.315614699237699,1.0460895901041531,0.25597709132212954,0.6624404562051319,No country-specific confidence interval; small-country point estimates are unstable
+Switzerland,LightGBM,191,12,1.342789910574564,1.0676270545308564,0.22492270974604844,0.6216645611187173,No country-specific confidence interval; small-country point estimates are unstable
+Ukraine,Training event/block mean,16,1,0.7079773959978444,0.5566491307663,0.5180441489748475,0.6243584943057672,No country-specific confidence interval; small-country point estimates are unstable
+Ukraine,Training mean,16,1,1.030598154607068,0.7737413169319826,-0.0212855662909055,,No country-specific confidence interval; small-country point estimates are unstable
+Ukraine,Ridge,16,1,0.8538677619976888,0.6373747824958772,0.2989488483310805,0.6302625935427011,No country-specific confidence interval; small-country point estimates are unstable
+Ukraine,LightGBM,16,1,0.7457540079872683,0.5614741483648362,0.46523907553843136,0.6190835176068943,No country-specific confidence interval; small-country point estimates are unstable
+United Kingdom of Great Britain and Northern Ireland,Training event/block mean,16,1,1.205001410357414,1.0586253048482148,0.2661616955053392,0.4188808785243331,No country-specific confidence interval; small-country point estimates are unstable
+United Kingdom of Great Britain and Northern Ireland,Training mean,16,1,1.494788750992607,1.337217438494935,-0.12923650309323653,,No country-specific confidence interval; small-country point estimates are unstable
+United Kingdom of Great Britain and Northern Ireland,Ridge,16,1,1.4919869752307438,1.32289323680728,-0.12500727358552788,0.38938222510712656,No country-specific confidence interval; small-country point estimates are unstable
+United Kingdom of Great Britain and Northern Ireland,LightGBM,16,1,1.578579816644405,1.387608314684408,-0.2593845411778266,0.3244448004883166,No country-specific confidence interval; small-country point estimates are unstable
+United States of America,Training event/block mean,16,1,1.054261164111194,0.8595821325658909,-0.13451639045039188,0.3380096813144697,No country-specific confidence interval; small-country point estimates are unstable
+United States of America,Training mean,16,1,1.0383808835610158,0.895506391702846,-0.1005954819624304,,No country-specific confidence interval; small-country point estimates are unstable
+United States of America,Ridge,16,1,1.125149048492733,0.9113020385676021,-0.29221408856619613,0.3380096813144697,No country-specific confidence interval; small-country point estimates are unstable
+United States of America,LightGBM,16,1,1.3056426747863978,1.0497369215847578,-0.7400552181653595,0.2171353640543706,No country-specific confidence interval; small-country point estimates are unstable
+Austria,Ridge identity only,256,16,1.322240610651974,1.0358566460555172,0.28968483102285847,0.7085458398129052,No country-specific confidence interval; small-country point estimates are unstable
+Austria,LightGBM identity only,256,16,1.3339747422949029,1.0455283410532985,0.27702160540876675,0.7014437739582848,No country-specific confidence interval; small-country point estimates are unstable
+Belgium,Ridge identity only,368,23,1.5239114575622852,1.1836440058935505,0.21897057878591653,0.6081793398706661,No country-specific confidence interval; small-country point estimates are unstable
+Belgium,LightGBM identity only,368,23,1.5259855408504388,1.1954218280461961,0.21684312913808979,0.6030465171421517,No country-specific confidence interval; small-country point estimates are unstable
+Czech Republic,Ridge identity only,448,28,1.14801665490069,0.9250807568440178,0.21009441132382023,0.6409267861456132,No country-specific confidence interval; small-country point estimates are unstable
+Czech Republic,LightGBM identity only,448,28,1.1504318957751287,0.9309199600585877,0.20676724856816087,0.6299210207215974,No country-specific confidence interval; small-country point estimates are unstable
+Denmark,Ridge identity only,63,4,1.3304745193164735,1.1001512566910157,0.2346302282308308,0.7463504713517569,No country-specific confidence interval; small-country point estimates are unstable
+Denmark,LightGBM identity only,63,4,1.3420251339852003,1.1000203498495258,0.22128331195514794,0.7232759852490689,No country-specific confidence interval; small-country point estimates are unstable
+Estonia,Ridge identity only,304,19,1.1548349724056848,0.974336050476227,0.10980572138355882,0.5702617686622782,No country-specific confidence interval; small-country point estimates are unstable
+Estonia,LightGBM identity only,304,19,1.1654441606994657,0.9829114244178521,0.09337459501522527,0.5456304689000534,No country-specific confidence interval; small-country point estimates are unstable
+Finland,Ridge identity only,176,11,1.380178929147604,1.0732499621305784,0.21007213933419722,0.6611284334928125,No country-specific confidence interval; small-country point estimates are unstable
+Finland,LightGBM identity only,176,11,1.3887841261354108,1.080920960401426,0.2001912821151839,0.6520345711145324,No country-specific confidence interval; small-country point estimates are unstable
+France,Ridge identity only,796,50,1.6131985728934999,1.2141293208144577,0.20891407717354982,0.6440111406898299,No country-specific confidence interval; small-country point estimates are unstable
+France,LightGBM identity only,796,50,1.636697295084815,1.234654189104249,0.1856994512041501,0.6422555832483314,No country-specific confidence interval; small-country point estimates are unstable
+Gambia,Ridge identity only,16,1,1.2635289701946055,1.0144340798086704,0.42000088671970837,0.8729775519730785,No country-specific confidence interval; small-country point estimates are unstable
+Gambia,LightGBM identity only,16,1,1.2989175171812042,1.0449275630402979,0.3870570286805587,0.8470124355837828,No country-specific confidence interval; small-country point estimates are unstable
+Germany,Ridge identity only,1824,114,1.4082217881948589,1.0908369596336227,0.26322165690334587,0.6460647162485446,No country-specific confidence interval; small-country point estimates are unstable
+Germany,LightGBM identity only,1824,114,1.4169936598809607,1.1031553446957354,0.25401422373514737,0.6484666252751654,No country-specific confidence interval; small-country point estimates are unstable
+Greece,Ridge identity only,2061,129,1.5132462048807882,1.1495308436467662,0.18359703950421769,0.6154683387026905,No country-specific confidence interval; small-country point estimates are unstable
+Greece,LightGBM identity only,2061,129,1.5151921639348465,1.1593381912301546,0.18149598256647415,0.5995028251084958,No country-specific confidence interval; small-country point estimates are unstable
+Grenada,Ridge identity only,16,1,1.5763631940988008,1.4589704669377,-1.2511403818746714,0.27806449632389085,No country-specific confidence interval; small-country point estimates are unstable
+Grenada,LightGBM identity only,16,1,1.55596734842297,1.438982447933343,-1.1932642751582692,0.1819066115677496,No country-specific confidence interval; small-country point estimates are unstable
+Hungary,Ridge identity only,1038,65,1.3216964084122114,1.07348295431559,0.19120940835573408,0.6206567164196087,No country-specific confidence interval; small-country point estimates are unstable
+Hungary,LightGBM identity only,1038,65,1.3256644180636095,1.0832476357355276,0.18634580074949803,0.614390947917234,No country-specific confidence interval; small-country point estimates are unstable
+Iceland,Ridge identity only,32,2,0.8294203983213683,0.6616732124653559,0.49756881641331796,0.7185469875687716,No country-specific confidence interval; small-country point estimates are unstable
+Iceland,LightGBM identity only,32,2,0.8746014147030937,0.7241220845589338,0.44134008199883845,0.744125999523498,No country-specific confidence interval; small-country point estimates are unstable
+India,Ridge identity only,16,1,2.733402808537372,2.242829260608495,-0.20841643520242492,0.9315675811185744,No country-specific confidence interval; small-country point estimates are unstable
+India,LightGBM identity only,16,1,2.7807547879463037,2.2814233222044193,-0.2506469779500835,0.9440353460972019,No country-specific confidence interval; small-country point estimates are unstable
+Italy,Ridge identity only,5635,353,1.4393735467868511,1.1215528995341988,0.19540933004755667,0.5873738499099747,No country-specific confidence interval; small-country point estimates are unstable
+Italy,LightGBM identity only,5635,353,1.438616361190476,1.125827884864981,0.19625562074908487,0.5798893000584106,No country-specific confidence interval; small-country point estimates are unstable
+Latvia,Ridge identity only,240,15,1.1679945738485347,0.9354364571189623,0.3018203058225779,0.5754964194160397,No country-specific confidence interval; small-country point estimates are unstable
+Latvia,LightGBM identity only,240,15,1.1778616357046379,0.934616371545195,0.28997422197252254,0.5730245989577819,No country-specific confidence interval; small-country point estimates are unstable
+Netherlands,Ridge identity only,1280,80,1.202954906500134,0.950904653098845,0.3374012333074713,0.6853400813164876,No country-specific confidence interval; small-country point estimates are unstable
+Netherlands,LightGBM identity only,1280,80,1.2121732045289222,0.9603972840351765,0.3272072751825412,0.680714388488757,No country-specific confidence interval; small-country point estimates are unstable
+Norway,Ridge identity only,94,6,1.1502840385806976,0.9151279514832636,0.371420423275704,0.6501337648648451,No country-specific confidence interval; small-country point estimates are unstable
+Norway,LightGBM identity only,94,6,1.1702319337931042,0.9314197440022324,0.3494300946599568,0.6671163415892748,No country-specific confidence interval; small-country point estimates are unstable
+Poland,Ridge identity only,7019,439,1.2927814747732185,1.0316862749068192,0.11244716121630705,0.5933733503459456,No country-specific confidence interval; small-country point estimates are unstable
+Poland,LightGBM identity only,7019,439,1.2900455619199405,1.0370408889318623,0.11619984145889051,0.579798985923847,No country-specific confidence interval; small-country point estimates are unstable
+Portugal,Ridge identity only,9305,583,1.4348171132846517,1.1227115882872831,0.23450782392901592,0.6253377231126326,No country-specific confidence interval; small-country point estimates are unstable
+Portugal,LightGBM identity only,9305,583,1.441091140210717,1.1340302748188527,0.22779864976735353,0.6147050100262962,No country-specific confidence interval; small-country point estimates are unstable
+Qatar,Ridge identity only,32,2,0.949790648531754,0.8019572872286913,-0.016617335540459965,0.6502055699610508,No country-specific confidence interval; small-country point estimates are unstable
+Qatar,LightGBM identity only,32,2,0.9025053719984526,0.7557360641353053,0.08208741595430846,0.7261084820501296,No country-specific confidence interval; small-country point estimates are unstable
+Slovenia,Ridge identity only,400,25,1.2341615944735584,0.9311014948592472,0.368260998647301,0.7120144251852025,No country-specific confidence interval; small-country point estimates are unstable
+Slovenia,LightGBM identity only,400,25,1.2601831619199448,0.9575248673472663,0.3413404710488651,0.6935756047182777,No country-specific confidence interval; small-country point estimates are unstable
+South Korea,Ridge identity only,64,4,1.226617581562475,1.0201870746967923,0.2309602447314817,0.5445629196516975,No country-specific confidence interval; small-country point estimates are unstable
+South Korea,LightGBM identity only,64,4,1.2350022798727698,1.0244448708586065,0.22041057536649433,0.5380472333885321,No country-specific confidence interval; small-country point estimates are unstable
+Spain,Ridge identity only,2460,154,1.4623182318892076,1.129491615030037,0.211609897394482,0.5971458402538576,No country-specific confidence interval; small-country point estimates are unstable
+Spain,LightGBM identity only,2460,154,1.467093479248071,1.1353165472032347,0.20645246361305758,0.588330915547442,No country-specific confidence interval; small-country point estimates are unstable
+Sweden,Ridge identity only,384,24,1.5487082088175492,1.1337627233179475,0.2033787297209141,0.5776060836510174,No country-specific confidence interval; small-country point estimates are unstable
+Sweden,LightGBM identity only,384,24,1.5524009698389598,1.1417633212291107,0.19957525129688236,0.5849354183102689,No country-specific confidence interval; small-country point estimates are unstable
+Switzerland,Ridge identity only,191,12,1.2801194313300654,1.04295313638827,0.29558295966635884,0.6650596032523599,No country-specific confidence interval; small-country point estimates are unstable
+Switzerland,LightGBM identity only,191,12,1.2878445600834352,1.041784884250136,0.2870554242930039,0.6534697792514577,No country-specific confidence interval; small-country point estimates are unstable
+Ukraine,Ridge identity only,16,1,0.7079894486010919,0.5566307129998398,0.5180277392077202,0.6243584943057672,No country-specific confidence interval; small-country point estimates are unstable
+Ukraine,LightGBM identity only,16,1,0.7027108696331432,0.538583284767309,0.5251878585411975,0.6243584943057672,No country-specific confidence interval; small-country point estimates are unstable
+United Kingdom of Great Britain and Northern Ireland,Ridge identity only,16,1,1.205068417360233,1.0587185093682083,0.2660800795469054,0.4188808785243331,No country-specific confidence interval; small-country point estimates are unstable
+United Kingdom of Great Britain and Northern Ireland,LightGBM identity only,16,1,1.2440009747427503,1.1063296224969883,0.21789203649791666,0.4183297521015709,No country-specific confidence interval; small-country point estimates are unstable
+United States of America,Ridge identity only,16,1,1.0542212250966274,0.8595665385005191,-0.13443043336516425,0.3380096813144697,No country-specific confidence interval; small-country point estimates are unstable
+United States of America,LightGBM identity only,16,1,1.05816761978765,0.8667463962517932,-0.14293963354901784,0.3202973836036678,No country-specific confidence interval; small-country point estimates are unstable

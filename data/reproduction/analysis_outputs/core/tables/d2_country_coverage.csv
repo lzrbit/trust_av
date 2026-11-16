@@ -1,0 +1,30 @@
+country,n_completed_licensed,n_with_valid_risk,n_valid_risk_ratings,n_zero_no_operation,n_usable_events,duration_qc_pass_n,small_n_flag,flag_role
+Portugal,583,583,48495,477,9305,545,False,descriptive_flag_only_no_exclusion
+Poland,439,439,36605,271,7019,411,False,descriptive_flag_only_no_exclusion
+Italy,353,353,29170,482,5635,330,False,descriptive_flag_only_no_exclusion
+Spain,154,154,12857,79,2460,146,False,descriptive_flag_only_no_exclusion
+Greece,129,129,10666,170,2061,124,False,descriptive_flag_only_no_exclusion
+Germany,114,114,9508,68,1824,106,False,descriptive_flag_only_no_exclusion
+Netherlands,80,80,6696,24,1280,77,False,descriptive_flag_only_no_exclusion
+Hungary,65,65,5408,52,1038,61,False,descriptive_flag_only_no_exclusion
+France,50,50,4133,67,796,47,False,descriptive_flag_only_no_exclusion
+Czech Republic,28,28,2351,1,448,24,True,descriptive_flag_only_no_exclusion
+Slovenia,25,25,2099,1,400,25,True,descriptive_flag_only_no_exclusion
+Sweden,24,24,2016,0,384,22,True,descriptive_flag_only_no_exclusion
+Belgium,23,23,1932,0,368,22,True,descriptive_flag_only_no_exclusion
+Estonia,19,19,1588,8,304,17,True,descriptive_flag_only_no_exclusion
+Austria,16,16,1344,0,256,14,True,descriptive_flag_only_no_exclusion
+Latvia,15,15,1260,0,240,15,True,descriptive_flag_only_no_exclusion
+Switzerland,12,12,956,52,191,12,True,descriptive_flag_only_no_exclusion
+Finland,11,11,924,0,176,11,True,descriptive_flag_only_no_exclusion
+Norway,6,6,461,43,94,6,True,descriptive_flag_only_no_exclusion
+South Korea,4,4,336,0,64,4,True,descriptive_flag_only_no_exclusion
+Denmark,4,4,325,11,63,4,True,descriptive_flag_only_no_exclusion
+Iceland,2,2,168,0,32,2,True,descriptive_flag_only_no_exclusion
+Qatar,2,2,168,0,32,2,True,descriptive_flag_only_no_exclusion
+India,1,1,80,4,16,1,True,descriptive_flag_only_no_exclusion
+Grenada,1,1,84,0,16,1,True,descriptive_flag_only_no_exclusion
+Gambia,1,1,84,0,16,1,True,descriptive_flag_only_no_exclusion
+Ukraine,1,1,84,0,16,1,True,descriptive_flag_only_no_exclusion
+United Kingdom of Great Britain and Northern Ireland,1,1,84,0,16,1,True,descriptive_flag_only_no_exclusion
+United States of America,1,1,84,0,16,1,True,descriptive_flag_only_no_exclusion

@@ -2,7 +2,11 @@ PYTHON ?= python
 WORKSPACE ?= work
 FONT ?= Arial
 
-.PHONY: map check prepare figures tables panels examples smoke
+.PHONY: reproduce reproduce-full map check prepare figures tables panels examples smoke
+reproduce:
+	$(PYTHON) reproduce.py
+reproduce-full:
+	$(PYTHON) reproduce.py --full
 map:
 	$(PYTHON) manuscript.py list
 check:

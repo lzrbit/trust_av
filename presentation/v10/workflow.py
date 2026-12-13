@@ -1,6 +1,7 @@
 """General study workflow for main Fig. 1a, drawn entirely as vectors.
 
-The four equal rounded stages share heading, illustration and text baselines.
+The four rounded stages share heading, illustration and text baselines; the
+analysis stage is wider than the other three.
 Chart glyphs are schematic, with trust segments retaining the reported change
 directions; sample volumes come from the saved sample-flow table. Detailed
 stimulus drawings and rating-screen mechanics belong to the supplementary figures.
@@ -110,7 +111,7 @@ def _scenario_design(ax, left, width):
 def _questionnaire_design(ax, left, width):
     # A clipboard with question rows and selected rating circles is a generic
     # questionnaire, not a reconstruction of the study's actual response form.
-    x = left + width / 4
+    x = left + width * 0.27
     paper_left = x - 6
     ax.add_patch(Rectangle((paper_left, 6.1), 12, 14.8, facecolor="white",
                            edgecolor=S.SLATE, linewidth=0.7))
@@ -128,7 +129,7 @@ def _questionnaire_design(ax, left, width):
 
     # A coloured video frame and three risk anchors indicate clip-wise ratings.
     # No thumb or needle: the study does not record a default slider position.
-    x = left + 3 * width / 4
+    x = left + width * 0.73
     ax.add_patch(Rectangle((x - 6.3, 12.5), 12.6, 8.4, facecolor="#DCEFE9",
                            edgecolor=_QUESTIONNAIRE_ACCENT, linewidth=0.7))
     ax.add_patch(Polygon([(x - 1.1, 15), (x - 1.1, 18.4), (x + 1.6, 16.7)],
@@ -155,85 +156,81 @@ def _data_collection(ax, left, width, counts):
         _text(ax, x, label_y, label, va="baseline")
 
 
-def _analysis(ax, left, width):
-    # Equal white tiles echo the paper's charts. Curves, bands and bar
-    # lengths are schematic; only the palette and trust directions carry data.
-    # Wider tiles and half-millimetre gutters leave at least 1.5 mm between
-    # the centred labels, measured in Arial at the final 6.5-pt size.
-    tile_width = 11.05
-    centres = [left + x for x in (8.05, 19.6, 31.15)]
-    for x in centres:
-        ax.add_patch(FancyBboxPatch((x - tile_width / 2, 6.2), tile_width, 16.1,
-                                   boxstyle="round,pad=0,rounding_size=0.8",
-                                   facecolor="white", edgecolor="#DCDFE4",
-                                   linewidth=0.55, zorder=0))
+_REGION = {"Southern": "#D55E00", "Eastern": "#0072B2",
+           "Western": "#009E73", "Northern": "#CC79A7"}
 
-    # Broad, modest peaks interpolate six schematic clip values. Dense curves
-    # stay smooth; markers occur only at the six original clip positions.
+
+def _mini_axes(ax, x0, x1, y0, y1, xticks=(), yticks=()):
+    """Thin L-shaped axis with short outward ticks; no tick labels."""
+    _line(ax, [x0, x0, x1], [y1, y0, y0], S.GREY, lw=0.55, zorder=1)
+    for tick in xticks:
+        _line(ax, [tick, tick], [y0, y0 - 0.5], S.GREY, lw=0.55, zorder=1)
+    for tick in yticks:
+        _line(ax, [x0 - 0.5, x0], [tick, tick], S.GREY, lw=0.55, zorder=1)
+
+
+def _analysis(ax, left, width):
+    # Three mini-charts sit directly on the stage tint and share one axis
+    # frame (12.6 x 12.4 mm). Shapes are schematic; only the palettes and the
+    # directions of the two trust changes follow the results.
+    chart_width, y0, y1 = 12.6, 8.3, 20.7
+    step = (width - 3 * chart_width) / 3 + chart_width
+    centres = [left + width / 2 + (i - 1) * step for i in range(3)]
+
+    # Risk profiles: four regional samples follow one course at slightly
+    # different levels (region colours as in Figs 2 and 4).
     x = centres[0]
-    x0, x1, y0, y1 = x - 4.525, x + 4.525, 9.4, 20.5
-    _line(ax, [x0, x0, x1], [y1, y0, y0], S.GREY, lw=0.5, zorder=1)
-    clips = np.linspace(x0 + 0.4, x1 - 0.4, 6)
-    for clip in clips:
-        _line(ax, [clip, clip], [y0, y0 - 0.45], S.GREY, lw=0.5, zorder=1)
-    for y in (12.2, 16.0, 19.8):
-        _line(ax, [x0 - 0.4, x0], [y, y], S.GREY, lw=0.5, zorder=1)
+    x0, x1 = x - chart_width / 2, x + chart_width / 2
+    clips = np.linspace(x0 + 1.3, x1 - 0.9, 6)
+    _mini_axes(ax, x0, x1, y0, y1, xticks=clips, yticks=(11.2, 14.6, 18.0))
     positions = np.arange(1, 7)
     fine_positions = np.linspace(1, 6, 201)
     fine_x = np.linspace(clips[0], clips[-1], 201)
-    for scenario, peak, height, base in (
-        ("LC", 2.65, 5.7, 10.8), ("SVM", 3.0, 5.9, 10.95),
-        ("HB", 3.35, 5.5, 11.1), ("MB", 3.7, 5.15, 11.25),
-    ):
-        values = base + height * np.exp(-((positions - peak) / 1.7) ** 2)
+    for region, offset in (("Western", 1.5), ("Southern", 1.0),
+                           ("Northern", 0.5), ("Eastern", 0.0)):
+        values = 10.0 + offset + 7.2 * np.exp(-((positions - 3.6) / 1.45) ** 2)
         curve = CubicSpline(positions, values, bc_type="natural")(fine_positions)
-        colour = S.SCENARIO[scenario]
-        if scenario == "LC":
-            ax.fill_between(fine_x, curve - 0.35, curve + 0.35, color=colour,
-                            alpha=0.15, linewidth=0, zorder=1)
-        line, = ax.plot(fine_x, curve, color=colour, lw=0.65, marker="o",
-                        markevery=[0, 40, 80, 120, 160, 200], markersize=1.3,
-                        markeredgewidth=0, solid_capstyle="round",
-                        solid_joinstyle="round", zorder=2)
-        # Preserve the fine interpolation in vector and raster exports.
+        line, = ax.plot(fine_x, curve, color=_REGION[region], lw=0.8,
+                        solid_capstyle="round", solid_joinstyle="round", zorder=2)
         line.get_path().should_simplify = False
-    _stage_label(ax, x, "Risk dynamics")
+    _stage_label(ax, x, "Risk profiles")
 
-    # Paired endpoints retain ACC falling, LKS rising and overall nearly flat.
+    # Trust change: an open marker before and filled markers after the videos,
+    # as in Fig. 3a; ACC falls and LKS rises from a similar starting level.
     x = centres[1]
-    points_x = [x - 2.6, x + 2.6]
-    for px in points_x:
-        _line(ax, [px, px], [10.5, 20.2], "#D6D9DE", lw=0.5, zorder=1)
-    for item, before, after in (("acc", 18.9, 12.2),
-                                ("lks", 11.4, 17.8),
-                                ("overall", 15.8, 15.5)):
+    x0, x1 = x - chart_width / 2, x + chart_width / 2
+    before_x, after_x = x0 + 2.6, x1 - 5.2
+    _mini_axes(ax, x0, x1, y0, y1, xticks=(before_x, after_x), yticks=(11.2, 14.6, 18.0))
+    start = 14.9  # ACC and LKS trust began at similar levels
+    for item, after, label in (("acc", 11.2, "ACC"), ("lks", 18.6, "LKS")):
         colour = S.ITEM[item]
-        ax.plot(points_x, [before, after], color=colour, lw=0.7,
-                marker="o", markersize=2.0, markeredgewidth=0,
+        ax.plot([before_x, after_x], [start, after], color=colour, lw=0.8,
                 solid_capstyle="round", zorder=2)
-    _text(ax, points_x[0], 8.1, "Pre")
-    _text(ax, points_x[1], 8.1, "Post")
-    _stage_label(ax, x, "Trust")
+        ax.plot([after_x], [after], ls="", marker="o", markersize=2.6,
+                markerfacecolor=colour, markeredgecolor=colour,
+                markeredgewidth=0.7, zorder=3)
+        _text(ax, after_x + 1.2, after, label, size=5.5, color=colour, ha="left")
+    ax.plot([before_x], [start], ls="", marker="o", markersize=2.6,
+            markerfacecolor="white", markeredgecolor=S.SLATE,
+            markeredgewidth=0.7, zorder=4)
+    _stage_label(ax, x, "Trust change")
 
-    # One dominant stimulus bar and five shorter input-family contributions.
+    # Prediction: one dominant stimulus bar and shorter personal families.
     x = centres[2]
-    x0, x1, y0, y1 = x - 4.4, x + 4.4, 9.4, 20.6
-    _line(ax, [x0, x0, x1], [y1, y0, y0], S.GREY, lw=0.5, zorder=1)
-    for tick in (0, 2.9, 5.8, 8.7):
-        _line(ax, [x0 + tick, x0 + tick], [y0, y0 - 0.45],
-              S.GREY, lw=0.5, zorder=1)
+    x0, x1 = x - chart_width / 2, x + chart_width / 2
+    _mini_axes(ax, x0, x1, y0, y1, xticks=x0 + np.array([0, 3.9, 7.8, 11.7]))
     for i, (length, family) in enumerate((
-        (7.55, "Stimulus identity"), (3.8, "Demographics"),
-        (3.1, "Reported country"), (2.6, "Initial trust"),
-        (2.1, "Initial acceptance"), (1.6, "Automation use"),
+        (11.3, "Stimulus identity"), (2.9, "Demographics"),
+        (2.5, "Reported country"), (2.0, "Initial trust"),
+        (1.4, "Automation use"),
     )):
-        ax.barh(19.8 - i * 1.65, length * 1.1, left=x0, height=0.85,
+        ax.barh(19.2 - i * 2.35, length, left=x0 + 0.28, height=1.35,
                 color=S.FAMILY[family], linewidth=0, zorder=2)
     _stage_label(ax, x, "Prediction")
 
 
 def draw_workflow(builder, fig, box_mm):
-    """Draw four equal study stages in a 29-mm-high panel and return its axes."""
+    """Draw four study stages in a 29-mm-high panel and return its axes."""
     counts = builder.table("d2_sample_flow").set_index("measure")["n"].astype(int).to_dict()
     assert counts["completed_licensed"] == 2164 and counts["all_countries"] == 29
     assert counts["valid_nonzero_risk_ratings"] == 179966
@@ -249,21 +246,22 @@ def draw_workflow(builder, fig, box_mm):
     ax.set(xlim=(0, width), ylim=(0, height))
     ax.axis("off")
     gutter = 4.5
-    column = (width - 3 * gutter) / 4
-    starts = [i * (column + gutter) for i in range(4)]
+    # The analysis stage is wider so that its three charts read at print size.
+    columns = (33.0, 33.0, 33.0, width - 3 * gutter - 99.0)
+    starts = [sum(columns[:i]) + i * gutter for i in range(4)]
     titles = ("Scenario design", "Questionnaire design", "Data collection", "Data analysis")
-    for left, title, (fill, edge) in zip(starts, titles, _STAGE_COLOURS):
+    for left, column, title, (fill, edge) in zip(starts, columns, titles, _STAGE_COLOURS):
         ax.add_patch(FancyBboxPatch((left + 0.2, 0.35), column - 0.4, height - 0.7,
                                    boxstyle="round,pad=0,rounding_size=1.75",
                                    facecolor=fill, edgecolor=edge, linewidth=0.6, zorder=-2))
         _text(ax, left + column / 2, _STAGE_HEADING_Y, title, size=7, fontweight="bold")
-    for left in starts[:-1]:
+    for left, column in zip(starts[:-1], columns[:-1]):
         ax.add_patch(FancyArrowPatch((left + column + 0.6, height / 2),
                                     (left + column + gutter - 0.6, height / 2),
                                     arrowstyle="->", mutation_scale=4,
                                     lw=0.7, color=S.SLATE, shrinkA=0, shrinkB=0))
-    _scenario_design(ax, starts[0], column)
-    _questionnaire_design(ax, starts[1], column)
-    _data_collection(ax, starts[2], column, counts)
-    _analysis(ax, starts[3], column)
+    _scenario_design(ax, starts[0], columns[0])
+    _questionnaire_design(ax, starts[1], columns[1])
+    _data_collection(ax, starts[2], columns[2], counts)
+    _analysis(ax, starts[3], columns[3])
     return [ax]

@@ -1,4 +1,6 @@
-# Manuscript version 10: figure map
+# Panel inputs by render ID
+
+Render IDs are stable identifiers of the code; the number of each figure in the manuscript is given in [figures_and_tables.md](figures_and_tables.md). The regional figures (`FigRegions`, `FigRegionalTrust`) are described there.
 
 Generated from `render_v10.py` (`ENTRIES`) and the panel provenance records written by a full render. Render a figure with `python render_v10.py --workspace /path/to/private-workspace <ID>`; outputs go to `outputs/presentation/figures/<stem>.{pdf,png,svg}` and standalone panels to `outputs/presentation/panels/<ID>/`. Main figures place panel letters at the top left; Supplementary figures centre them below each panel. Tables S1–S23 are produced by `python manuscript.py --workspace /path/to/private-workspace tables`.
 

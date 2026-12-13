@@ -41,6 +41,13 @@ def build(workspace):
     manifest['tables'].append({'number':23,'file':str(target.relative_to(root)),'sha256':tables_extra.sha(target),
         'sources':[{'path':str(ref.relative_to(root)),'sha256':tables_extra.sha(ref)}],'n_display_rows':n,
         'conversion':'Saved values formatted; no new estimation'})
+    from . import tables_v11
+    regional=root/'outputs/regional/tables'
+    if not regional.exists():raise SystemExit('The regional tables need the regional stage output: '+str(regional.relative_to(root)))
+    for target in tables_v11.build(root):
+        manifest['tables'].append({'number':target.stem,'file':str(target.relative_to(root)),'sha256':tables_extra.sha(target),
+            'sources':[{'path':str(f.relative_to(root)),'sha256':tables_extra.sha(f)} for f in sorted(regional.glob('*')) if f.is_file()],
+            'conversion':'Saved values formatted; no new estimation'})
     edited=tables_v10.apply_text_edits(tables)
     for r in manifest['tables']:
         f=root/r['file']

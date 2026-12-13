@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One-command reproduction of every figure and table in the manuscript.
 
-    python reproduce.py            # all 33 figures and 23 SI tables from the bundled analysis outputs (minutes)
+    python reproduce.py            # all 35 figures and 25 SI tables from the bundled analysis outputs (minutes)
     python reproduce.py --full     # first re-run every analysis from the bundled participant data (hours)
 
 The default mode redraws all figures and regenerates all Supplementary tables from the saved analysis
@@ -32,7 +32,7 @@ REPO = Path(__file__).resolve().parent
 DATA = REPO / "data" / "reproduction"
 STAGES = ["metadata", "describe", "risk-distribution", "dynamics", "country", "risk-models", "trust-models",
           "trust-contrasts", "multiplicity", "prepost", "parameters", "differential-trust", "scenario-family",
-          "whatif", "parameter-inference", "country-reference"]
+          "whatif", "parameter-inference", "country-reference", "regional"]
 FIGURE_PACKAGES = ["numpy", "pandas", "scipy", "matplotlib", "pyarrow", "pypdf", "PIL"]
 ANALYSIS_PACKAGES = ["statsmodels", "sklearn", "lightgbm", "shap", "openpyxl"]
 
@@ -196,9 +196,9 @@ def main() -> None:
             target = ws / "outputs" / rel
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(DATA / "analysis_outputs" / rel, target)
-    say("Drawing all 33 figures ...")
+    say("Drawing all 35 figures ...")
     run([sys.executable, "render_v10.py", "--workspace", str(ws)], ws / "logs" / "figures.log")
-    say("Building all 23 Supplementary tables ...")
+    say("Building all 25 Supplementary tables ...")
     run([sys.executable, "manuscript.py", "--workspace", str(ws), "tables"], ws / "logs" / "tables.log")
     report.update(verify(ws, env))
     report["minutes"] = round((time.time() - started) / 60, 1)
@@ -206,10 +206,10 @@ def main() -> None:
 
     t, f = report["tables"], report["figures"]
     say("")
-    say(f"Supplementary tables : {len(t['identical'])}/23 identical to the published versions"
+    say(f"Supplementary tables : {len(t['identical'])}/25 identical to the published versions"
         + (f"; different: {', '.join(t['different'])}" if t["different"] else "")
         + (f"; missing: {', '.join(t['missing'])}" if t["missing"] else ""))
-    say(f"Figures              : {len(f['identical'])}/33 pixel-identical to the published versions"
+    say(f"Figures              : {len(f['identical'])}/35 pixel-identical to the published versions"
         + (f"; different: {', '.join(f['different'])}" if f["different"] else "")
         + (f"; missing: {', '.join(f['missing'])}" if f["missing"] else ""))
     if args.full:

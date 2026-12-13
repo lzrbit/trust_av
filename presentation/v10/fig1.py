@@ -169,26 +169,17 @@ def render(builder):
     flow = builder.table("d2_sample_flow").set_index("measure")["n"].to_dict()
     a = draw_workflow(builder, fig, (11.5, 106, 162.5, 29))
     builder.panel(1, "a", "General study workflow", ["tables/d2_sample_flow.csv"],
-                  "Four equal rounded boxes with light blue, green, amber and lilac tints show scenario design, "
-                  "questionnaire design, data collection and data analysis, connected by arrows between the boxes. "
-                  "LC, SVM, HB and MB retain their scenario colours in equally scaled road pictograms labelled "
-                  "105 events (scripted motorway events simulated in IPG CarMaker with controlled distance, speed "
-                  "and braking). A clipboard with coloured rating dots represents the attitude questionnaire. "
-                  "A coloured video frame and a green–amber–red scale represent clip-wise risk ratings and the "
-                  "Safe, Risky and Almost crash anchors, without a slider thumb or needle. "
-                  "Six attitudes are rated before and after the videos on 0–10 scales; perceived risk is rated "
-                  "on a 0–10 slider after each 6-s clip. The online Prolific experiment in 2023 includes "
-                  "2,164 licensed drivers, 29 reported countries, 16 events per driver and 179,966 valid risk ratings. "
-                  "All stage-bottom labels share one typographic baseline, including the lower data-volume row. "
-                  "Three equal white rounded tiles labelled Risk dynamics, Trust and Prediction contain miniature "
-                  "charts: four scenario-coloured curves across six clip positions with dots, ticks and a faint "
-                  "band around one curve; a Pre/Post slope chart with ACC falling, LKS rising and overall trust "
-                  "nearly flat in their item colours; and six family-coloured contribution bars, with stimulus "
-                  "identity longest. Chart shapes, band width and bar lengths are illustrative, not saved "
-                  "estimates or confidence intervals. A 29-mm panel-a box keeps figure height "
-                  "at 139 mm while retaining the "
-                  "geometry of panels b–d. Saved sample-flow accounting assertions are retained. "
-                  "A response of zero denotes no slider movement and is not a valid risk rating.")
+                  "Four rounded boxes with light blue, green, amber and lilac tints show scenario design, "
+                  "questionnaire design, data collection and data analysis, connected by arrows; the analysis box "
+                  "is wider. LC, SVM, HB and MB retain their scenario colours in equally scaled road pictograms "
+                  "labelled 105 events. A clipboard with rating dots represents the attitude questionnaire; a video "
+                  "frame and a green, amber and red scale represent clip-wise risk ratings. The data-collection "
+                  "numbers (2,164 drivers, 29 reported countries, 16 events each, 179,966 valid ratings) come from "
+                  "the saved sample-flow table. Three schematic mini-charts sit on the analysis tint: four "
+                  "region-coloured risk profiles of one shape at slightly different levels; ACC trust falling and "
+                  "LKS trust rising from a similar starting level (open marker before, filled markers after); and "
+                  "family-coloured contribution bars with stimulus identity longest. Chart shapes and bar lengths "
+                  "are illustrative, not saved estimates.")
     groups = [("a", a), ("b", _country_panel(builder, fig, flow)),
               ("c", _age_panel(builder, fig, flow)), ("d", _hb_panel(builder, fig))]
     builder.finish(fig, groups, allow_raster=False)

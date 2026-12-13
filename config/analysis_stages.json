@@ -560,6 +560,31 @@
    "output_directory": "outputs/country_reference",
    "heavy": false,
    "arguments": []
+  },
+  {
+   "id": "regional",
+   "script": "analysis/regional_analysis.py",
+   "command": [
+    "python",
+    "run.py",
+    "regional"
+   ],
+   "inputs": [
+    {
+     "base": "data",
+     "path": "participants.parquet",
+     "access": "authorized_individual_data"
+    },
+    {
+     "base": "data",
+     "path": "windows.parquet",
+     "access": "authorized_individual_data"
+    }
+   ],
+   "requires_stages": [],
+   "output_directory": "outputs/regional",
+   "heavy": false,
+   "arguments": []
   }
  ]
 }

@@ -17,7 +17,7 @@ Field definitions follow [docs/data_schema.md](../../docs/data_schema.md) and [d
 
 ## analysis_outputs/ — saved analysis results (input to `reproduce.py`)
 
-The numeric outputs of the analysis stages from which the figures and Supplementary tables are drawn, in the folder layout the analysis code writes (`core/`, `parameters/`, `parameter_inference/`, `prepost/`, `whatif/`, `country_reference/`) plus five aggregate display tables in `presentation/tables/`. Two files contain one row per held-out prediction (`core/prediction/m2_oof_shap.parquet`, `core/prediction/m2_sampled_true_interactions.parquet`); all others are summaries.
+The numeric outputs of the analysis stages from which the figures and Supplementary tables are drawn, in the folder layout the analysis code writes (`core/`, `parameters/`, `parameter_inference/`, `prepost/`, `whatif/`, `country_reference/`, `regional/`) plus five aggregate display tables in `presentation/tables/`. Two files contain one row per held-out prediction (`core/prediction/m2_oof_shap.parquet`, `core/prediction/m2_sampled_true_interactions.parquet`); all others are summaries.
 
 | Folder | Files | Size |
 |---|---|---|
@@ -28,11 +28,12 @@ The numeric outputs of the analysis stages from which the figures and Supplement
 | `parameters/tables` | 11 | 169 kB |
 | `prepost/tables` | 1 | 2 kB |
 | `presentation/tables` | 5 | 24 kB |
+| `regional/tables` | 10 | 48 kB |
 | `whatif/tables` | 6 | 89 kB |
 
 ## reference/ — published outputs for verification
 
-`reference/tables/` holds the 23 Supplementary tables as typeset in the manuscript; `reference/figure_pixels.json` holds a hash of the pixel content of each of the 33 published figures. `reproduce.py` compares its outputs with both.
+`reference/tables/` holds the 25 Supplementary tables as typeset in the manuscript; `reference/figure_pixels.json` holds a hash of the pixel content of each of the 35 published figures. `reproduce.py` compares its outputs with both.
 
 ## Source
 

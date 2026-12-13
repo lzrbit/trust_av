@@ -1,0 +1,45 @@
+{
+  "seed": 20261126,
+  "bootstrap": 2000,
+  "europe_n": 2154,
+  "europe_countries": 23,
+  "outside_europe_n": 10,
+  "outside_europe_countries": 6,
+  "region_n": {
+    "Southern Europe": 1244,
+    "Eastern Europe": 533,
+    "Western Europe": 295,
+    "Northern Europe": 82,
+    "Outside Europe": 10
+  },
+  "countries_per_region": {
+    "Southern Europe": 5,
+    "Eastern Europe": 4,
+    "Western Europe": 6,
+    "Northern Europe": 8,
+    "Outside Europe": 6
+  },
+  "r5": {
+    "total_variance": 4.905237655044538,
+    "stimulus_share": 0.3580102761857382,
+    "participant_share": 0.21877227208195218,
+    "residual_share": 0.42369945615372223,
+    "country_share_of_participant_variance": 0.0372425574952124,
+    "region_share_of_participant_variance": 0.04979862309427716,
+    "country_share_of_total": 0.008387854147899172,
+    "region_share_of_total": 0.011392119581044812,
+    "n_ratings": 179966,
+    "n_stimulus_cells": 549
+  },
+  "large_countries": [
+    "Portugal",
+    "Poland",
+    "Italy",
+    "Spain",
+    "Greece",
+    "Germany",
+    "Netherlands",
+    "Hungary",
+    "France"
+  ]
+}

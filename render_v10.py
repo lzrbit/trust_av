@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the version-10 manuscript figures from saved numeric outputs.
+"""Render the manuscript figures from saved numeric outputs.
 
 Usage: python render_v10.py --workspace /path/to/workspace [Fig1 Fig2 ... FigS1]
 """
@@ -17,6 +17,9 @@ ENTRIES = {
     'Fig3': ('figure_3_trust', 'presentation.v10.fig3', 'render'),
     'Fig4': ('figure_4_prediction', 'presentation.v10.fig45', 'render_fig4'),
     'Fig5': ('figure_5_profiles', 'presentation.v10.fig45', 'render_fig5'),
+    # Regional figures (main Figs 2 and 4 of the manuscript)
+    'FigRegions': ('figure_2_regions', 'presentation.v11.regions', 'render_regions'),
+    'FigRegionalTrust': ('figure_4_regional_trust', 'presentation.v11.regions', 'render_regional_trust'),
     'FigS1': ('figure_s_scenarios', 'presentation.v10.schematic', 'render_figS1'),
     'FigS2': ('figure_s_rating_procedure', 'presentation.v10.schematic', 'render_figS2'),
     # Supplementary figures (job E1: si_a.py; job E2: si_b.py)
@@ -65,7 +68,8 @@ def main():
         stem, module, func = ENTRIES[fid]
         b.current = {'id': fid, 'output': f'outputs/presentation/figures/{stem}.pdf'}
         getattr(importlib.import_module(module), func)(b)
-    rep = b.reportdir / ('v10_render_manifest_' + '_'.join(a.ids) + '.json')
+    tag = 'all' if a.ids == list(ENTRIES) else '_'.join(a.ids)
+    rep = b.reportdir / ('v10_render_manifest_' + tag + '.json')
     rep.write_text(json.dumps({'outputs': b.outputs, 'layouts': b.layouts, 'panels': b.panels}, indent=2, default=str) + '\n')
 
 
